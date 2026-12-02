@@ -398,7 +398,7 @@ def build(clean: bool = True) -> None:
             if r in by_ref:
                 continue
             props = fs[0]["properties"]
-            lid = f"data-{r}"
+            lid = "data-" + re.sub(r"[^A-Za-z0-9-]+", "_", unicodedata.normalize("NFKD", r).encode("ascii", "ignore").decode()).strip("_")
             lin = Lineage(lid, props.get("route") or "bus", "Non documentée", {"id": lid, "auto": True})
             p = Period(lin, 0, r.lstrip("T") if props.get("route") == "tram" else r, None, None, props.get("colour"),
                        props.get("text_colour"), [props.get("from"), props.get("to")], [], None, [], start_known=False)
@@ -410,7 +410,7 @@ def build(clean: bool = True) -> None:
         for r, l in d["by_ref"].items():
             if r in by_ref:
                 continue
-            lid = f"data-{r}"
+            lid = "data-" + re.sub(r"[^A-Za-z0-9-]+", "_", unicodedata.normalize("NFKD", r).encode("ascii", "ignore").decode()).strip("_")
             mode = "tram" if r.startswith("T") and r[1:].isdigit() else "bus"
             lin = Lineage(lid, mode, "Non documentée", {"id": lid, "auto": True})
             p = Period(lin, 0, l["_ref"], None, None, l.get("colour"), None, l.get("termini") or [], [], None,
