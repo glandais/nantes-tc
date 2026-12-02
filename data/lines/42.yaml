@@ -1,0 +1,30 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '42'
+mode: bus
+category: Bus
+names:
+- ref: '42'
+  start: '1977-09-05'
+  colour: '#BFD630'
+  text_colour: '#000000'
+  termini:
+  - Pirmil
+  - Vertou
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105083801/http://tanexpress.free.fr/lignestan/ligne42P+R/index.html
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 9.4
+stops_count: 27
+description: La ligne 42 relie le pôle multimodal Pirmil au centre de Vertou. Elle dessert les quartiers des bords
+  de Sèvre, la Route de Clisson, la Gare de Vertou Nord, le quartier résidentiel nord de Vertou et le hameau du
+  Bignonnet.
+history:
+- text: Entre le 10 janvier 2005 et le 3 novembre 2006, une ligne secondaire, la 42 P+R, reliait Pirmil au parc
+    relais des Bourdonnières. Jusqu'en 2006, la ligne circulait entre Commerce et Poste de Beautour. Puis, avec
+    la création de la ligne 4, elle a été prolongée à Vertou via l'ancien itinéraire de la 43. Elle a ensuite été
+    limitée à Pirmil en 2013.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105083801/http://tanexpress.free.fr/lignestan/ligne42P+R/index.html
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

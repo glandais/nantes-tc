@@ -1,0 +1,38 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C1
+mode: bus
+category: Chronobus
+names:
+- ref: '21'
+  end: '2012-09-30'
+  colour: '#18C4F4'
+  termini:
+  - Gare de Chantenay
+  - Perray
+  notes: Remplacée par la ligne C1.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: C1
+  start: '2012-10-01'
+  colour: '#0DC5F4'
+  text_colour: '#FFFFFF'
+  termini:
+  - Gare de Chantenay
+  - Haluchère – Batignolles
+  sources:
+  - wp-chronobus
+  - https://semitan.tan.fr/la-rentree-2020-2021
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 9
+stops_count: 30
+history:
+- text: La ligne C1 a remplacé l'ancienne ligne 21 qui reliait la Gare de Chantenay à Perray (actuel terminus de
+    la ligne 11). La ligne a repris l'ancien itinéraire de la ligne 23 entre Chocolaterie et Haluchère – Batignolles.
+  sources:
+  - wp-chronobus
+  - https://semitan.tan.fr/la-rentree-2020-2021
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

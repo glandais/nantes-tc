@@ -1,0 +1,38 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '40'
+mode: bus
+category: Bus
+names:
+- ref: '74'
+  start: '1991-08-26'
+  end: '2015-08-23'
+  colour: '#C0D434'
+  termini:
+  - Mendès France – Bellevue
+  - Neustrie
+  notes: Remplacée par la ligne 40.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '40'
+  start: '2015-08-24'
+  colour: '#FFF000'
+  text_colour: '#000000'
+  termini:
+  - Mendès France – Bellevue
+  - Neustrie
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+length_km: 7.1
+stops_count: 5
+description: Elle relie les pôles d'échanges de Mendès France – Bellevue et Neustrie, en passant par le Pont de
+  Cheviré.
+history:
+- text: Elle a remplacé la ligne 74, datant du 26 août 1991.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

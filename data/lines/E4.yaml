@@ -1,0 +1,26 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: E4
+mode: bus
+category: Express
+names:
+- ref: E4
+  start: '2006-11-06'
+  colour: '#E2001A'
+  text_colour: '#FFFFFF'
+  termini:
+  - Porte de Vertou
+  - Vertou
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 4.4
+stops_count: 6
+description: La ligne relie la Porte de Vertou, terminus de la ligne 4, à la commune de Vertou, via la RD 59 et
+  le quartier du Bignonnet.
+history:
+- text: La ligne Express Vertou, aujourd'hui E4, fut créée en novembre 2006 avec le lancement de la ligne 4, afin
+    de relier le terminus Porte de Vertou de la ligne 4 à la commune de Vertou. Son itinéraire de desserte de Vertou
+    a été légèrement modifié en 2010, afin de desservir le Bignonnet.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

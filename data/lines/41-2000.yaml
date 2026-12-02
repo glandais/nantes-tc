@@ -1,0 +1,18 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 41-2000
+mode: bus
+category: Bus
+names:
+- ref: '41'
+  end: '2000-08-27'
+  colour: '#F01C24'
+  termini:
+  - Cholière
+  - Commerce
+  notes: Remplacée par la ligne 3.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- '3'

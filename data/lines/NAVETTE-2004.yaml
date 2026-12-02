@@ -1,0 +1,15 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: NAVETTE-2004
+mode: bus
+category: Navette
+names:
+- ref: NAVETTE
+  start: '2003'
+  end: '2004-08-23'
+  colour: '#0474BC'
+  termini:
+  - Souillarderie
+  - Vieux Doulon via Pin Sec et Perray
+  notes: Remplacée par l'ancienne ligne 48 (Souillarderie ↔ Vieux Doulon).
+  sources:
+  - wp-bus

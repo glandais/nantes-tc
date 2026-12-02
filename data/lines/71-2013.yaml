@@ -1,0 +1,20 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 71-2013
+mode: bus
+category: Bus
+names:
+- ref: '71'
+  end: '2013-08-25'
+  colour: '#946CAC'
+  termini:
+  - Beaujoire
+  - Souillarderie
+  notes: Remplacée par les lignes C7, 77 et 87.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- C7
+- '77'
+- '87'

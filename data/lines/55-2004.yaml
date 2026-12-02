@@ -1,0 +1,19 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 55-2004
+mode: bus
+category: Bus
+names:
+- ref: '55'
+  end: '2004-08-23'
+  colour: '#C0D434'
+  termini:
+  - Thébaudières
+  - Commerce
+  notes: Remplacée par les lignes 54 (devenue ligne C8) (qu'elle suivait en majorité) et 80 (actuelle ligne 89).
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- C8
+- '89'

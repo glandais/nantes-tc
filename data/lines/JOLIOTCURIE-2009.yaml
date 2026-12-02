@@ -1,0 +1,15 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: JOLIOTCURIE-2009
+mode: bus
+category: Navette
+names:
+- ref: JOLIOTCURIE
+  end: '2009-08-24'
+  colour: '#1172B1'
+  termini:
+  - (Circulaire) Pirmil
+  - via Saint-Jacques, Bonne Garde, Saint-Jean, Clos Toreau, Cimetière St-Jacques
+  notes: Navette circulaire Joliot Curie.
+  sources:
+  - wp-bus
+  - https://nantes.maville.com/actu/actudet_-15-lignes-de-bus-sur...-des-voies-de-garage-_loc-1039171_actu.Htm

@@ -1,0 +1,53 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C20
+mode: bus
+category: Chronobus
+names:
+- ref: '25'
+  start: '1977-03-07'
+  end: '2015-08-23'
+  colour: '#FFF100'
+  termini:
+  - Gare de Chantenay
+  - École Centrale ─ Audencia
+  notes: Remplacée par la ligne 20 (actuelle ligne C20).
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '20'
+  start: '2015-08-24'
+  end: '2018-08-26'
+  colour: '#FFF100'
+  termini:
+  - Gare de Chantenay
+  - École Centrale ─ Audencia
+  notes: Remplacée par la ligne C20.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: C20
+  start: '2018-08-27'
+  colour: '#FFF100'
+  text_colour: '#000000'
+  termini:
+  - Gare Maritime
+  - École Centrale – Audencia
+  sources:
+  - wp-chronobus
+  - https://semitan.tan.fr/rentree-2022-2023
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2020-2021
+length_km: 13.4
+stops_count: 37
+history:
+- text: La ligne C20 a remplacé l'ancienne ligne 20/25 (Gare de Chantenay ↔ École Centrale – Audencia). À la rentrée
+    2022, la ligne est prolongée de la gare de Chantenay à la Gare Maritime.
+  sources:
+  - wp-chronobus
+  - https://semitan.tan.fr/rentree-2022-2023
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2020-2021

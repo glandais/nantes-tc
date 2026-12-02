@@ -1,0 +1,35 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '89'
+mode: bus
+category: Bus
+names:
+- ref: '80'
+  end: '2013-08-25'
+  colour: '#F87C24'
+  termini:
+  - Le Cardo
+  - Beauséjour
+  notes: Remplacée par la ligne 89.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '89'
+  start: '2013-08-26'
+  colour: '#71BF44'
+  text_colour: '#FFFFFF'
+  termini:
+  - Le Cardo
+  - Beauséjour
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 14.6
+stops_count: 36
+towns: Nantes et Orvault
+description: Elle relie les pôles d'échanges Le Cardo et Beauséjour, en passant par la ville d'Orvault.
+history:
+- text: Elle a remplacé l'ancienne ligne 80.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

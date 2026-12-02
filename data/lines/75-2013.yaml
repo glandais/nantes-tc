@@ -1,0 +1,18 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 75-2013
+mode: bus
+category: Bus
+names:
+- ref: '75'
+  end: '2013-08-25'
+  colour: '#FCA41C'
+  termini:
+  - Toutes-Aides
+  - Bournière
+  notes: Remplacée en partie par la ligne 87.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- '87'

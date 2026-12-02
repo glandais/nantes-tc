@@ -1,0 +1,16 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 40-2004
+mode: bus
+category: Bus
+names:
+- ref: '40'
+  end: '2004-04-04'
+  colour: '#F01C24'
+  termini:
+  - Sillon de Bretagne
+  - Cholière via Beauséjour
+  notes: Remplacée par le prolongement de la ligne 3 à Sillon de Bretagne.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

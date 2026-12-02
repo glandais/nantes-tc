@@ -1,0 +1,27 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '91'
+mode: bus
+category: Bus
+names:
+- ref: '91'
+  start: '1979-09-03'
+  colour: '#20B14A'
+  text_colour: '#FFFFFF'
+  termini:
+  - Couëron Bougon
+  - Mendès France – Bellevue
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf
+length_km: 12.2
+stops_count: 38
+description: La ligne relie la ligne 1 soit à Mendès France – Bellevue en journée, soit à François Mitterrand en
+  soirée, aux villes de Saint-Herblain et de Couëron.
+history:
+- text: En 2015, la branche vers le bac de Couëron est reprise par la ligne 71 nouvellement crée. La ligne 91 n'a
+    donc plus que Couëron – Bougon pour seul terminus.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf

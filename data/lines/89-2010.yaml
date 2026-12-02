@@ -1,0 +1,18 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 89-2010
+mode: bus
+category: Bus
+names:
+- ref: '89'
+  start: '1994-08-29'
+  end: '2010-07-09'
+  colour: '#E8B474'
+  termini:
+  - Bac Indret
+  - Neustrie
+  notes: Supprimée.
+  sources:
+  - wp-bus
+  - http://omnibus-nantes.fr/photo.php?table=IMG&photo=6930
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

@@ -1,0 +1,32 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: E8
+mode: bus
+category: Express
+names:
+- ref: E8
+  start: '2010-08-23'
+  colour: '#E2001A'
+  text_colour: '#FFFFFF'
+  termini:
+  - La Cochère
+  - Greneraie
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/rentree-2022-2023
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf
+length_km: 22.9
+stops_count: 14
+description: 'La ligne relie les pôles d''échanges de Greneraie et de Pirmil aux villes du sud-Loire à l''ouest
+  de Nantes : La Montagne, Saint-Jean-de-Boiseau et Le Pellerin. Elle emprunte la Route de Pornic et la Route de
+  Paimbœuf entre Pirmil et La Montagne.'
+history:
+- text: La ligne Express du Pellerin fut créée en 2010 afin de relier rapidement les villes du sud-Loire à Nantes.
+    À la rentrée 2022, une expérimentation de prolongement sur une durée de deux ans a été mise en place jusqu'au
+    lieu-dit de « La Cochère », avec comme objectif d'atteindre les 70 montées par jour en moyenne sur ce prolongement,
+    .
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/rentree-2022-2023
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf

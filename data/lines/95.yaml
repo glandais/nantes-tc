@@ -1,0 +1,34 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '95'
+mode: bus
+category: Bus
+names:
+- ref: '95'
+  start: '1979-09-03'
+  colour: '#CBDB2B'
+  text_colour: '#000000'
+  termini:
+  - Haluchère – Batignolles
+  - Bois Saint-Lys
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/rentree-2022-2023
+length_km: 10
+stops_count: 21
+description: La ligne 95 relie le pôle d'échange multimodal Haluchère – Batignolles aux quartiers nord-est de Carquefou,
+  par la route de Carquefou, le dépôt du Bêle de la SEMITAN et l'ouest de la zone d'activités de Nant'est Entreprises.
+history:
+- text: 'En 2004, avec la création de l''Express de Carquefou, la ligne 95 (Haluchère ↔ Bois Saint-Lys) effectue
+    donc dorénavant son terminus à Souchais, et la branche vers Bois St-Lys est reprise par la ligne 85. En 2006,
+    pour effectuer une meilleure desserte des quartiers de la Fleuriaye et du Souchais, le tracé de la ligne ainsi
+    que son terminus ont été modifiés dans ce secteur. En 2013 enfin, l''itinéraire de la ligne 95 voit son itinéraire
+    modifié entre Haluchère – Batignolles et Bêle, afin de desservir la route de Carquefou. Une petite branche au
+    niveau du Champ de manœuvre constituée de 2 arrêts, Primagaz et Cadranière, déjà desservie par quelques services,
+    est définitivement supprimée cette année-là. À la rentrée 2022, son terminus est inversé avec la ligne 85 :
+    la ligne 95 reprend donc le tracé de la ligne 85 entre les arrêts Schweitzer et Bois Saint-Lys, revenant à son
+    ancien terminus d''avant 2004, et son amplitude est prolongée d''une heure en soirée.'
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/rentree-2022-2023

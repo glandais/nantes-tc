@@ -1,0 +1,18 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 57-2001
+mode: bus
+category: Bus
+names:
+- ref: '57'
+  start: '2000-06-13'
+  end: '2001-11-02'
+  colour: '#F46C54'
+  termini:
+  - Palais de Justice
+  - Commerce
+  notes: Permettait de desservir le nouveau Palais de Justice. Supprimée avec l'ouverture de la Passerelle Victor-Schœlcher.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://web.archive.org/web/20100209081108/http://tanexpress.free.fr/lignestan/ligne57/
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

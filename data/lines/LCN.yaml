@@ -1,0 +1,28 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: LCN
+mode: bus
+category: Circuit de La Chapelle
+names:
+- ref: LCN
+  start: '1997-08-25'
+  colour: '#F83C24'
+  text_colour: '#FFFFFF'
+  termini:
+  - La Chapelle-sur-Erdre
+  - Pont Pilet
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 7.6
+stops_count: 10
+description: Le circuit part de La Chapelle-sur-Erdre, remonte par la Rue de Sucé pour rejoindre la Rue des Réfractaires
+  au S.T.O. et ainsi traverser les voies du tram-train et rejoindre l'entrée est de la Gare de La Chapelle-Aulnay.
+  Elle emprunte ensuite l'Avenue du Manoir, l'Avenue de l'Orangerie, la Rue du Port aux Cerises et la RD 69 pour
+  rejoindre la rue de la Charlière et ainsi desservir les petits bourgs au nord de La Chapelle via la Rue de la
+  Hillet, la Rue du Vivier et la RD 39.
+history:
+- text: La ligne a été créée en 1997 pour desservir le nord de La Chapelle en heure de pointe, à la place du TAD
+    La Chapelle. Elle était autrefois numérotée 156.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

@@ -1,0 +1,26 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '30'
+mode: bus
+category: Bus
+names:
+- ref: '30'
+  start: '2006-11-06'
+  colour: '#FFF100'
+  text_colour: '#000000'
+  termini:
+  - Trentemoult
+  - Joliverie / Îles de Loire
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 9.7
+stops_count: 37
+description: La ligne 30 est une ligne périphérique qui relie le dépôt de Trentemoult de la SEMITAN à l'est de Saint-Sébastien-sur-Loire
+  (arrêt Îles de Loire), en desservant Rezé d'ouest en est et Saint-Sébastien-sur-Loire du sud au nord-est.
+history:
+- text: Avec la création de la ligne 4 en 2006, une réorganisation du sud-Loire a eu lieu. La ligne 30 est donc
+    née, résultat de la fusion de l'ancienne ligne 31 (Trentemoult ↔ Gare SNCF Sud), d'un petit bout du tracé de
+    l'ancienne ligne 38 entre Naudières et Marterie, et de l'ancien tracé de la ligne 26 entre Saint-Jean et Savarières.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

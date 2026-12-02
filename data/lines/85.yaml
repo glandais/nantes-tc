@@ -1,0 +1,31 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '85'
+mode: bus
+category: Bus
+names:
+- ref: '85'
+  start: '1978-09-04'
+  colour: '#F6ADCC'
+  text_colour: '#000000'
+  termini:
+  - Haluchère – Batignolles
+  - Souchais
+  sources:
+  - wp-bus
+  - https://semitan.tan.fr/rentree-2022-2023
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020
+length_km: 12
+stops_count: 31
+description: Elle relie le pôle d'échange multimodal Haluchère – Batignolles à la ville de Carquefou, par la Route
+  de Paris et la zone d'activités Nant'est Entreprises.
+history:
+- text: 'La ligne a repris l''ancien terminus de la ligne 95 Bois Saint-Lys en 2004. Son tracé a été également légèrement
+    modifié en 2012, au niveau de la zone d''activités Nant''est Entreprises. À la rentrée 2022, son terminus est
+    inversé avec la ligne 95 : la ligne 85 reprend donc le tracé de la ligne 95 entre les arrêts Centre de Carquefou
+    et Souchais, et est équipée de bus articulés.'
+  sources:
+  - wp-bus
+  - https://semitan.tan.fr/rentree-2022-2023
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020

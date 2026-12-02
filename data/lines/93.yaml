@@ -1,0 +1,33 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '93'
+mode: bus
+category: Bus
+names:
+- ref: '93'
+  start: '1980-09-01'
+  end: '2026-08-31'
+  colour: '#5AC4C4'
+  text_colour: '#FFFFFF'
+  termini:
+  - Hôpital Laënnec
+  - Bobby Sands / Hauts de Couëron
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 5.7
+stops_count: 21
+description: La ligne 93 relie l'Hôpital Laënnec aux Hauts de Couëron, par le terminus de la François Mitterrand,
+  et différents pôles d'activités.
+history:
+- text: 'La ligne reliait au départ les arrêts C.H.U. Nord (aujourd''hui Hôpital Laënnec) et Bellevue par la rue
+    des Johardières et la D75. Puis, avec le prolongement de la ligne 1 en 2000, elle a été limitée à François Mitterrand.
+    En 2006, son tracé est modifié : la ligne part du terminus Bobby Sands, passe par François Mitterrand devenu
+    un arrêt, passe par l''Avenue Jacques Cartier pour remonter vers l''Hôpital Laënnec, nouveau nom du terminus
+    C.H.U. Nord, où elle effectue une boucle pour desservir les différents services. En 2010, la ligne a été prolongée
+    de Bobby Sands à Hauts de Couëron, et l''année suivante, ce prolongement est dorénavant desservi uniquement
+    en heures de pointe en semaine. Suite au prolongement de la ligne C3 à Bio Ouest Laënnec, la ligne 93 est supprimée
+    et la desserte de l’hôpital est désormais reprise par la nouvelle ligne TE3 (Tempo 3) entre Bio Ouest et l’hôpital.
+    Le reste de la ligne entre F. MITTERRAND et Haut de Couëron est reprise par la 71 prolongée.'
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

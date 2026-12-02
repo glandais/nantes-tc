@@ -1,0 +1,15 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: NAVETTEDIRECTE-x
+mode: bus
+category: Navette
+names:
+- ref: NAVETTEDIRECTE
+  start: '2003-12-15'
+  colour: '#F3B1CD'
+  termini:
+  - Commerce
+  - Gare SNCF
+  notes: Navette directe entre Commerce et la Gare SNCF (pas d'arrêt intermédiaire).
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105085245/http://tanexpress.free.fr/lignestan/navette_commerce_garesncf/index.html

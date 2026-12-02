@@ -1,0 +1,26 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: LCO
+mode: bus
+category: Circuit de La Chapelle
+names:
+- ref: LCO
+  start: '1997-08-25'
+  colour: '#08ACEC'
+  text_colour: '#FFFFFF'
+  termini:
+  - La Chapelle-sur-Erdre
+  - René Cassin
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 8.3
+stops_count: 13
+description: Le circuit part de La Chapelle-sur-Erdre, emprunte la Rue Louis Maisonneuve pour desservir les lieux-dits
+  de l'Évardière, Massigné, Le caillou blanc, La Rouaudière, Le Gray et la Noue Verrière, avant de redescendre vers
+  René Cassin par la Route de la Chapelle-sur-Erdre.
+history:
+- text: La ligne a été créée en 1997 pour desservir l'ouest de La Chapelle en heure de pointe, à la place du TAD
+    La Chapelle. Elle était autrefois numérotée 146.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

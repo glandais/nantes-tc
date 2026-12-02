@@ -1,0 +1,40 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '79'
+mode: bus
+category: Bus
+names:
+- ref: '87'
+  end: '2010'
+  colour: '#78BC44'
+  termini:
+  - Les Anges / Launay
+  - Beauséjour
+  notes: Remplacée par la ligne 79, et les prolongements des lignes 59 et 80 (actuelle ligne 89).
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '79'
+  start: '2000-08-28'
+  colour: '#F6ADCC'
+  text_colour: '#000000'
+  termini:
+  - Orvault
+  - Beauséjour
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 9.6
+stops_count: 26
+description: La ligne 79 est une ligne reliant le pôle multimodal Beauséjour à Orvault en desservant les quartiers
+  de la Ferrière, la Gobinière, le nord de la Cholière, la Baronnière, le Bois Raguenet et le bourg d'Orvault.
+history:
+- text: Cette ligne, créée en 2000 entre Beauséjour et Les Anges, n'a pas remplacée d'anciennes lignes lors de sa
+    création, mais suit juste un bout du tracé de la ligne 87 (Beauséjour ↔ Les Anges / Bugallière) et un bout de
+    la ligne 12 (limitée plus tard à Beauséjour). À la rentrée 2004, la ligne a été limitée entre Orvault – Morlière
+    et Les Anges, avant d'être reprolongée à Beauséjour en 2010, avec la suppression de l'ancienne ligne 87 et la
+    modification du terminus de la ligne 12, et adopte ainsi le tracé que l'on connais aujourd'hui. Dernière modification
+    en date, la ligne est prolongée à un nouveau terminus, Orvault, en 2012.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

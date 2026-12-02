@@ -1,0 +1,49 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '98'
+mode: bus
+category: Bus
+names:
+- ref: '98'
+  start: '1981-09-07'
+  colour: '#FBA61C'
+  text_colour: '#000000'
+  termini:
+  - Brains / Saint-Léger-les-Vignes
+  - Neustrie
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf
+  - https://semitan.tan.fr/rentree-2022-2023
+- ref: '68'
+  start: '2013-08-26'
+  end: '2021-08-29'
+  colour: '#2C4393'
+  termini:
+  - Brains
+  - Saint-Aignan-de-Grand-Lieu
+  notes: Ancienne ligne navette. Les horaires de la ligne permettaient une correspondance avec les TER en gare de
+    Bouaye. Remplacée par la ligne 98.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+length_km: 19.1
+stops_count: 37
+description: 'La ligne 98 part du pôle d''échanges Neustrie en direction de l''Aéroport de Nantes-Atlantique et
+  le parc d''activités environnant, puis dessert les villes de Saint-Aignan-de-Grand-Lieu et Bouaye avant de former
+  deux branches : l''une desservant Brains et l''autre Saint-Léger-les-Vignes.'
+history:
+- text: 'La ligne fut prolongée de Pirmil à Greneraie en 2006 avec la création de la ligne 4, sans autre modifications
+    de son itinéraire. À la rentrée du réseau TAN le 30 août 2021, le tracé de la ligne est complètement revu :
+    elle part dorénavant de Neustrie (au lieu de Greneraie) puis emprunte l''itinéraire de l''ancienne ligne 48
+    jusqu''à l''aéroport avant de reprendre son ancien tracé jusqu''à Saint-Aignan-de-Grand-Lieu ou elle effectue
+    une nouvelle boucle à l''intérieur de la commune, puis reprend le tracé de l''ancienne ligne 68 jusqu''à Bouaye
+    avant de reprendre les branches de Brains et de Saint-Léger-les-Vignes de la ligne 88 (qui a été également modifiée).
+    À la rentrée 2022, la ligne est reprise provisoirement par la Semitan afin de pallier le manque de conducteurs
+    chez l''entreprise affrétée Transdev STAO PL 44.'
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf
+  - https://semitan.tan.fr/rentree-2022-2023

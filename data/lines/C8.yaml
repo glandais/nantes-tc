@@ -1,0 +1,39 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C8
+mode: bus
+category: Chronobus
+names:
+- ref: '54'
+  start: '1989-08-28'
+  end: '2025-08-25'
+  colour: '#C0D434'
+  termini:
+  - Marcel Paul
+  - Saupin
+  notes: Remplacé par la ligne C8
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: C8
+  start: '2025-08-25'
+  colour: '#BFD630'
+  text_colour: '#000000'
+  termini:
+  - Marcel Paul
+  - Saupin
+  sources:
+  - wp-chronobus
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 9.2
+stops_count: 30
+description: La ligne C8 est une ligne desservant le nord-ouest de Nantes, entre le Stade Marcel-Saupin et le terminus
+  de la ligne 3 Marcel Paul (à proximité du dépôt SEMITAN de Saint-Herblain), via Gare Sud, Commerce, Anatole France,
+  le quartier du Carcouët et le quartier du Breil.
+history:
+- text: La ligne 54 est devenue la ligne C8 du chronobus à Nantes le 25 août 2025.
+  sources:
+  - wp-chronobus
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

@@ -1,0 +1,30 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '96'
+mode: bus
+category: Bus
+names:
+- ref: '96'
+  start: '1979-09-03'
+  colour: '#FBA61C'
+  text_colour: '#000000'
+  termini:
+  - Bout des Pavés
+  - Coutancière
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/rentree-2022-2023
+length_km: 9.4
+stops_count: 20
+description: La ligne 96 relie les lignes 2 et 3 du tramway à la ville de La Chapelle-sur-Erdre, par la RD69.
+history:
+- text: 'En 2007, la ligne a vu son terminus de La Chapelle inversé avec celui de la ligne 86 : L''Aulnay, auparavant
+    desservi par la ligne 86, revient à la ligne 96, et Coutancière passe de la ligne 96 à la 86. L''itinéraire
+    de la ligne 96 a également été légèrement modifié cette année là, et passe depuis par l''arrêt Géraudière. En
+    2014, la ligne 96 fut rejoint par la 86 à L''Aulnay, avec le prolongement de cette ligne à cette gare. À la
+    rentrée 2022, la ligne est limitée à Bout des Pavés et ne dessert donc plus le tronçon entre Bout des Pavés
+    et Beauséjour.'
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/rentree-2022-2023

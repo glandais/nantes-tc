@@ -1,0 +1,17 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: NAVETTE-2014
+mode: bus
+category: Navette
+names:
+- ref: NAVETTE
+  start: '2013'
+  end: '2014-08-24'
+  colour: '#1172B1'
+  termini:
+  - École Centrale – Audencia
+  - Babinière
+  notes: Remplacée par la ligne 66.
+  sources:
+  - wp-bus
+successors:
+- '66'

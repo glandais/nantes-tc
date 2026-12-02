@@ -1,0 +1,27 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: LO
+mode: bus
+category: Luciole / nuit
+names:
+- ref: LO
+  start: '2019-09-07'
+  colour: '#FDCC00'
+  text_colour: '#000000'
+  termini:
+  - (Circulaire) Hangar à Bananes
+  - via Gare Maritime, Mairie de Chantenay, Tertre, Dervallières, Beauséjour, Rond-point de Rennes, 50 Otages, Commerce
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 19.6
+stops_count: 47
+description: Le circuit part des boîtes de nuit du Hangar à bananes et remonte vers le Square Jean-Baptiste-Daviais
+  par le Boulevard de la Prairie-au-Duc et le Pont Haudaudine. Il emprunte le Quai de la Fosse puis le Quai Marquis-d'Aiguillon
+  vers la Gare de Chantenay, remonte le Boulevard de la Liberté puis suit la ligne 1 jusqu'à Jamet. Il suit ensuite
+  la ligne C20 jusqu'à Beauséjour, où il reprend la ligne 12 jusqu'au centre-ville en passant par le Boulevard Robert-Schuman
+  et la Rue Paul-Bellamy, puis reprend son itinéraire entre le Square Daviais et le Hangar à bananes.
+history:
+- text: Ce circuit, comme la Luciole Nord et la Luciole Sud, a remplacé l'ancien « circuit du samedi ».
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

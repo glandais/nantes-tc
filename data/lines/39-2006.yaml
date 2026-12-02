@@ -1,0 +1,22 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 39-2006
+mode: bus
+category: Bus
+names:
+- ref: '39'
+  end: '2006-11-05'
+  colour: '#FBA61C'
+  termini:
+  - Pirmil
+  - La Herdrie
+  notes: Remplacée par les lignes 27 et 28 (de Martellière à Mermoz), 28 (de Mermoz à Vertonne) et 27 (de Gare de
+    Vertou Nord à La Herdrie) lors du lancement de la ligne 4.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070102235456/http://tanexpress.free.fr/dossiers/rentrees2006/06_11_2006.html
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- '27'
+- '28'
+- '4'

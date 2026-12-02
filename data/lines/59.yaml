@@ -1,0 +1,26 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '59'
+mode: bus
+category: Bus
+names:
+- ref: '59'
+  start: '2000-08-28'
+  colour: '#F6ADCC'
+  text_colour: '#000000'
+  termini:
+  - Mendès France – Bellevue
+  - Bout des Landes
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 14.2
+stops_count: 45
+description: Elle relie le pôle d'échanges Mendès France – Bellevue et le quartier du Bout des Landes au nord de
+  Nantes via l'ouest de Nantes (Le Preux, Hermeland, le Breil, Beauséjour, Bout des Pavés, Le Cardo)
+history:
+- text: À son ouverture, la ligne 59 circulait entre Mendès France – Bellevue et Beauséjour. Ensuite, en 2010, elle
+    a été prolongée jusqu'au Cardo, puis jusqu'à Bout des Landes en 2012, après la création de la ligne C2 qui a
+    remplacé la ligne 32.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

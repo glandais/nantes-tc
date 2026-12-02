@@ -1,0 +1,19 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 43-2006
+mode: bus
+category: Bus
+names:
+- ref: '43'
+  end: '2006-11-05'
+  colour: '#B4DCAC'
+  termini:
+  - Pirmil
+  - Vertou
+  notes: Remplacée en partie par la modification de la ligne 42 lors du lancement de la ligne 4.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- '42'
+- '4'

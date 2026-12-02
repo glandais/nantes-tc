@@ -1,0 +1,26 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: LCE
+mode: bus
+category: Circuit de La Chapelle
+names:
+- ref: LCE
+  start: '1997-08-25'
+  colour: '#78BC44'
+  text_colour: '#FFFFFF'
+  termini:
+  - (Circulaire) La Chapelle-sur-Erdre
+  - via La Vrière, Erdre Active ou La Desnerie, Cotalard, La Haie
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 8.9
+stops_count: 17
+description: Le circuit part de La Chapelle-sur-Erdre, suit les lignes 86 et 96 jusqu'à La Cogne, puis dessert la
+  zone commerciale et la gare d'Erdre Active, le Cotalard, La Haie, puis remonte jusqu'à La Chapelle-sur-Erdre par
+  la Gare de La Chapelle-Centre. Certains départs passent par Desnerie et ne desservent donc pas la Gare d'Erdre-Active.
+history:
+- text: La ligne a été créée en 1997 pour desservir le sud et l'est de La Chapelle en heure de pointe, à la place
+    du TAD La Chapelle. Elle était autrefois numérotée 136.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

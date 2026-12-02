@@ -1,0 +1,21 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 48-2021
+mode: bus
+category: Bus
+names:
+- ref: '48'
+  start: '2016-09-01'
+  end: '2021-08-29'
+  colour: '#00A651'
+  termini:
+  - Neustrie
+  - Nantes Atlantique / Bélouga
+  notes: Desserte du terminus Bélouga uniquement du lundi au vendredi en heure de pointe. Remplacée par les lignes
+    98 (de Neustrie à Aéroclub) et 38 (de Aéroport à Bélouga).
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- '98'
+- '38'

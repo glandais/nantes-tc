@@ -1,0 +1,30 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '27'
+mode: bus
+category: Bus
+names:
+- ref: '27'
+  start: '1991-08-26'
+  colour: '#8DD8F8'
+  text_colour: '#000000'
+  termini:
+  - Pirmil
+  - La Herdrie
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020
+length_km: 10.1
+stops_count: 25
+towns: Nantes, Saint-Sébastien-sur-Loire et Basse-Goulaine
+description: Elle relie le Pôle d'échanges Pirmil au Lycée de La Herdrie de Basse-Goulaine, à proximité de la RN
+  249, en passant par Saint-Sébastien-sur-Loire, la Gare de Vertou et les centres commerciaux de Saint-Sébastien
+  et de Pôle Sud.
+history:
+- text: La ligne 27 (Commerce ↔ Gripots) a été modifiée en 2006 avec la création de la ligne 4, et reprend grossièrement
+    l'itinéraire de l'ancienne ligne 39 (Pirmil ↔ La Herdrie). Depuis le passage de la ligne 29 en Chronobus (ligne
+    C9), la ligne 27 est la seule à aller au Lycée de la Herdrie.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020

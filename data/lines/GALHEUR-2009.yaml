@@ -1,0 +1,16 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: GALHEUR-2009
+mode: bus
+category: Navette
+names:
+- ref: GALHEUR
+  end: '2009-08-24'
+  colour: '#1172B1'
+  termini:
+  - Neustrie
+  - Galheur 2
+  notes: Navette du quartier de Galheur (Bouguenais). La ligne desservait l'arrêt Galheur 1 (arrêt Galheur de la
+    ligne 98), et l'arrêt Galheur 2 (terminus) situé au croisement de la Rue de Galheur et de l'Avenue des Frênes.
+  sources:
+  - wp-bus
+  - https://nantes.maville.com/actu/actudet_-15-lignes-de-bus-sur...-des-voies-de-garage-_loc-1039171_actu.Htm

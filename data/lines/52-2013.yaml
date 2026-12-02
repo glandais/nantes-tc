@@ -1,0 +1,19 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 52-2013
+mode: bus
+category: Bus
+names:
+- ref: '52'
+  end: '2013-08-25'
+  colour: '#CC9C54'
+  termini:
+  - Hôtel de Région
+  - Haluchère
+  notes: Remplacée par les lignes 23 et 26.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- '23'
+- '26'

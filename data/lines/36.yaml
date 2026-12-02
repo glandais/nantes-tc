@@ -1,0 +1,50 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '36'
+mode: bus
+category: Bus
+names:
+- ref: '36'
+  start: '1976-09-06'
+  colour: '#5AC4C4'
+  text_colour: '#FFFFFF'
+  termini:
+  - Croix Jeannette
+  - Greneraie
+  sources:
+  - wp-bus
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-bus-surcharges-l-offre-va-evoluer-a-partir-du-2-novembre-b264745e-139d-11eb-be1e-263096f07ad9
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020
+  - https://actu.fr/pays-de-la-loire/nantes_44109/bus-et-tramways-a-nantes-la-tan-decale-sa-rentree-de-nouveaux-horaires-lundi-2-novembre_35815256.html
+  - https://semitan.tan.fr/la-rentree-2020-2021
+- ref: '37'
+  start: '2005-08-29'
+  end: '2013-08-25'
+  colour: '#24B44C'
+  termini:
+  - Croix Jeanette
+  - Neustrie
+  notes: Limitée à Neustrie en 2010 (elle allait avant jusqu'à Nantes Atlantique ou Airbus). Remplacée par la ligne
+    36.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+length_km: 13.2
+stops_count: 32
+description: Elle relie les 2 pôles importants du sud de Nantes (Greneraie et Pirmil) au quartier résidentiel de
+  la Croix Jeannette à Bouguenais en desservant les Nouvelles Cliniques Nantaises, la ZAC des Isles, Trentemoult,
+  le quartier du Châtelier, le pôle de Neustrie, le Piano'cktail, et le centre de Bouguenais.
+history:
+- text: Jusqu'en 2006, la ligne 36 allait jusqu'à Chalonges. Puis, avec la création de la ligne 4, elle a été limitée
+    à Greneraie, son terminus actuel. À la rentrée 2020 (qui a lieu exceptionnellement le 2 novembre 2020 à cause
+    de la crise sanitaire), la ligne retrouve son tracé normal via les arrêts Tabarly, Haute Île, Platière, Basse
+    Île et Sorin après 22 h 30 (ces arrêts n'étaient auparavant pas desservis en service nocturne, les bus effectuaient
+    donc un trajet direct entre Pirmil et Seil), .
+  sources:
+  - wp-bus
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-bus-surcharges-l-offre-va-evoluer-a-partir-du-2-novembre-b264745e-139d-11eb-be1e-263096f07ad9
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020
+  - https://actu.fr/pays-de-la-loire/nantes_44109/bus-et-tramways-a-nantes-la-tan-decale-sa-rentree-de-nouveaux-horaires-lundi-2-novembre_35815256.html
+  - https://semitan.tan.fr/la-rentree-2020-2021

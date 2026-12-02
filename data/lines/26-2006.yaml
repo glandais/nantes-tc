@@ -1,0 +1,22 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 26-2006
+mode: bus
+category: Bus
+names:
+- ref: '26'
+  start: '1977-03-07'
+  end: '2006-11-05'
+  colour: '#5CACDC'
+  termini:
+  - Commerce
+  - Profondine
+  notes: Remplacée par les lignes 4 (de Duchesse Anne à Clos Toreau) et 30 (de Saint-Jean à Savarières) lors du
+    lancement de la ligne 4.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://web.archive.org/web/20070102235456/http://tanexpress.free.fr/dossiers/rentrees2006/06_11_2006.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- '30'
+- '4'

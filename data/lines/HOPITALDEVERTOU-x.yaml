@@ -1,0 +1,14 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: HÔPITALDEVERTOU-x
+mode: bus
+category: Navette
+names:
+- ref: HÔPITALDEVERTOU
+  colour: '#B6A5C9'
+  termini:
+  - Vertou
+  - Hôpital de Vertou
+  notes: Navette Hôpital de Vertou.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084512/http://tanexpress.free.fr/lignestan/hiver20062007/index.html

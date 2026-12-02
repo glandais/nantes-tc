@@ -1,0 +1,19 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: OCÉANESUD-2019
+mode: bus
+category: Navette
+names:
+- ref: OCÉANESUD
+  start: '2017-08-28'
+  end: '2019-08-26'
+  colour: '#2484C4'
+  termini:
+  - (Circulaire) Champ Fleuri (C4)
+  - via Océane Sud, Taillis, Roulière
+  notes: Expérience sur 2 ans de navette de desserte des entreprises d'Océane Sud aux Sorinières. Exploitée avec
+    1 minibus de 9 places. Toutes les 10 minutes de 7 h 30 à 8 h 30 et de 17 h 30 à 18 h 30. Supprimée faute de
+    fréquentation suffisante.
+  sources:
+  - wp-bus
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/les-sorinieres-une-navette-de-la-tan-dessert-oceane-sud-5208347
+  - https://semitan.tan.fr/la-rentree-2019-2020

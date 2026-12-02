@@ -1,0 +1,27 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: LN
+mode: bus
+category: Luciole / nuit
+names:
+- ref: LN
+  start: '2019-09-07'
+  colour: '#D62C88'
+  text_colour: '#FFFFFF'
+  termini:
+  - (Circulaire) Hangar à Bananes
+  - via Commerce, Foch – Cathédrale, Michelet, Porte de la Chapelle, Haluchère – Batignolles, Rond-point de Paris
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 20.4
+stops_count: 34
+description: Le circuit part des boîtes de nuit du Hangar à bananes et remonte jusqu'à Commerce par le Boulevard
+  de la Prairie-au-Duc et le Pont Haudaudine. Il suit ensuite le parcours de la « Luciole Chantrerie » à travers
+  le quartier de Michelet, le campus du Petit Port, la Porte de la Chapelle et le quartier de la Beaujoire. Il rejoint
+  ensuite la Haluchère, puis redescend vers le centre par le Boulevard Jules-Verne, la Rue du Général-Buat, la Rue
+  du Maréchal-Joffre et reprend son itinéraire entre la Place Maréchal-Foch et le Hangar à bananes.
+history:
+- text: Ce circuit, comme la Luciole Ouest et la Luciole Sud, a remplacé l'ancien « circuit du samedi ».
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

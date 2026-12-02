@@ -1,0 +1,19 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 24-2013
+mode: bus
+category: Bus
+names:
+- ref: '24'
+  end: '2013-08-25'
+  colour: '#9C74B4'
+  termini:
+  - Commerce
+  - Pirmil via Hôtel de Région
+  notes: Limitée à Commerce en 2010 (elle allait avant jusqu'à Preux, près de la station Frachon). Remplacée en
+    partie par la ligne C5.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- C5

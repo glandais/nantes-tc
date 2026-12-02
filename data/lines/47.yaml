@@ -1,0 +1,25 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '47'
+mode: bus
+category: Bus
+names:
+- ref: '47'
+  start: '2004-08-23'
+  colour: '#B19AC9'
+  text_colour: '#FFFFFF'
+  termini:
+  - Vertou
+  - Pégers / Grande Noëlle
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 7
+stops_count: 33
+description: 'La ligne 47 relie le centre de Vertou aux villages sud, via 2 branches : une vers Grande Noëlle (limitée
+  à Landas jusqu''en 2009), et une autre vers Pégers.'
+history:
+- text: La ligne a été créée en 2004 pour desservir les villages sud de Vertou en heure de pointe, à la place du
+    TAD Vertou (qui lui circule en heures creuses).
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

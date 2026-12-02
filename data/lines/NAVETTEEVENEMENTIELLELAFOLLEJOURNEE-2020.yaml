@@ -1,0 +1,15 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: NAVETTEÉVÉNEMENTIELLELAFOLLEJOURNÉE-2020
+mode: bus
+category: Navette
+names:
+- ref: NAVETTEÉVÉNEMENTIELLELAFOLLEJOURNÉE
+  start: '1996-02-10'
+  end: '2020-02-02'
+  colour: '#F88C3C'
+  termini:
+  - Delorme
+  - Cité des Congrès
+  notes: Supprimée.
+  sources:
+  - wp-bus

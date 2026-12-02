@@ -1,0 +1,39 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C4
+mode: bus
+category: Chronobus
+names:
+- ref: '94'
+  end: '2012-09-30'
+  colour: '#74C445'
+  termini:
+  - Greneraie
+  - Les Sorinières
+  notes: Remplacée par la ligne C4.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: C4
+  start: '2012-10-01'
+  colour: '#71BF44'
+  text_colour: '#FFFFFF'
+  termini:
+  - Greneraie
+  - Les Sorinières
+  sources:
+  - wp-chronobus
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf
+length_km: 10.5
+stops_count: 27
+history:
+- text: La ligne C4 a remplacé l'ancienne ligne 94 (Greneraie ↔ Les Sorinières). Elle fut au départ exploitée par
+    les Voyages Quérard (dépôt des Sorinières) avant d'être récupérée par le dépôt de Trentemoult de la SEMITAN
+    à la rentrée 2019.
+  sources:
+  - wp-chronobus
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf

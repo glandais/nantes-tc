@@ -1,0 +1,25 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '77'
+mode: bus
+category: Bus
+names:
+- ref: '77'
+  start: '2013-08-26'
+  colour: '#B5DDF3'
+  text_colour: '#000000'
+  termini:
+  - Haluchère – Batignolles
+  - Sables d'Or
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 12.6
+stops_count: 33
+description: La ligne 77 part de Haluchère – Batignolles et remonte vers Thouaré-sur-Loire en empruntant des rues
+  parallèles à la Route de Paris et passant dans la zone d'activités Nant'est Entreprises.
+history:
+- text: Cette ligne est le résultat de la fusion d'un petit bout de l'ancienne ligne 71 (Beaujoire ↔ Souillarderie)
+    et de l'ancienne ligne 78 (Haluchère – Batignolles ↔ Gare de Thouaré-sur-Loire).
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

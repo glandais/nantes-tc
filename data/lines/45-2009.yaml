@@ -1,0 +1,27 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 45-2009
+mode: bus
+category: Bus
+names:
+- ref: NAVETTE
+  start: '2003'
+  end: '2004-08-23'
+  colour: '#74BC44'
+  termini:
+  - Mendès France – Bellevue
+  - Égalité
+  notes: Remplacée par la ligne 45.
+  sources:
+  - wp-bus
+- ref: '45'
+  start: '2004'
+  end: '2009-08-24'
+  colour: '#6CC4C4'
+  termini:
+  - Mendès France – Bellevue
+  - Mellinet via Gare de Chantenay
+  notes: Supprimée.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

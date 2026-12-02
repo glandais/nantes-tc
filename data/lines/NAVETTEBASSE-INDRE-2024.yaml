@@ -1,0 +1,18 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: NAVETTEBASSE-INDRE-2024
+mode: bus
+category: Navette
+names:
+- ref: NAVETTEBASSE-INDRE
+  start: '2022-01-02'
+  end: '2024-07-29'
+  colour: '#0177BC'
+  termini:
+  - Basse-Indre
+  - Chabossière / Arcades / Haute-Indre
+  notes: 'Supprimée.
+
+    |}'
+  sources:
+  - wp-bus
+  - https://www.ouest-france.fr/pays-de-la-loire/coueron-44220/une-navette-gratuite-vers-le-marche-de-basse-indre-le-dimanche-matin-613b7c40-8051-11ec-a25c-37add6aa5cb4

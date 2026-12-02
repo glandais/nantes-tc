@@ -1,0 +1,15 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: NAVETTE-2006
+mode: bus
+category: Navette
+names:
+- ref: NAVETTE
+  start: '2004'
+  end: '2006-11-05'
+  colour: '#1172B1'
+  termini:
+  - Gare SNCF Sud
+  - Beaulieu (actuel Hôtel de Région)
+  notes: Supprimée avec le lancement de la ligne 4.
+  sources:
+  - wp-bus

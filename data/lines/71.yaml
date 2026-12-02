@@ -1,0 +1,41 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '71'
+mode: bus
+category: Bus
+names:
+- ref: '84'
+  start: '1988-08-29'
+  end: '2015-08-23'
+  colour: '#CBD300'
+  termini:
+  - Sinière
+  - Hermeland
+  notes: Remplacée par la ligne 71.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '71'
+  start: '2015-08-24'
+  colour: '#CBD300'
+  text_colour: '#000000'
+  termini:
+  - Bobby Sands / Haut de Couëron
+  - Bac de Couëron
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 12.8
+stops_count: 31
+description: La ligne 71 relie le terminus de la ligne 1 François Mitterrand au bac de Couëron, en passant par la
+  ville de Couëron.
+history:
+- text: Cette ligne est le résultat de la fusion de l'ancienne ligne 84 (Sinière ↔ Hermeland) et de la branche de
+    la ligne 91 vers le bac de Couëron. Elle passe également par des quartiers non desservis jusque là, comme les
+    Vieilles Terres, la Noé Allais, et le nord/ouest du centre de Couëron. Avec le prolongement de la ligne C3 à
+    Armor en 2018, la ligne est limitée au terminus du tramway François Mitterrand cette année-là. En 2026, suite
+    à la suppression de la ligne 93, la ligne 71 est prolongée afin de reprendre une partie de son parcours entre
+    F. MITTERRAND et Haut de Couëron.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

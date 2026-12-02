@@ -1,0 +1,36 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C5
+mode: bus
+category: Chronobus
+names:
+- ref: C5
+  start: '2013-08-26'
+  end: '2020-02-26'
+  colour: '#8DD8F8'
+  text_colour: '#000000'
+  termini:
+  - Gare Sud / Commerce (en service de nuit)
+  - Hangar à bananes
+  sources:
+  - wp-chronobus
+  - https://actu.fr/pays-de-la-loire/nantes_44109/nantes-entre-gare-le-hangar-bananes-ligne-c5-devient-une-ligne-busway-ce-jeudi_31687270.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf
+  - https://semitan.tan.fr/la-rentree-2019-2020
+length_km: 6
+stops_count: 15
+history:
+- text: La ligne C5 a remplacé l'ancienne ligne 58 entre Quai des Antilles et Vincent Gâche, et l'ancienne ligne
+    24 entre Rondeau (renommé Conservatoire) et Gare SNCF Sud (renommé Gare Sud). Entre Vincent Gâche et Conservatoire,
+    la ligne emprunte le Boulevard Vincent-Gâche et la Rue Gaëtan-Rondeau, en desservant l'arrêt Fonderies nouvellement
+    créé, et l'arrêt Île de Nantes de la ligne 4. Elle fut prolongée au Hangar à bananes le 26 août 2019 (pérennisant
+    ainsi en journée le prolongement de la ligne mis en place uniquement en service de nuit), puis remplacée par
+    la ligne 5 le jeudi 27 février 2020.
+  sources:
+  - wp-chronobus
+  - https://actu.fr/pays-de-la-loire/nantes_44109/nantes-entre-gare-le-hangar-bananes-ligne-c5-devient-une-ligne-busway-ce-jeudi_31687270.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf
+  - https://semitan.tan.fr/la-rentree-2019-2020

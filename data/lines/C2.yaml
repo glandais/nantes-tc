@@ -1,0 +1,44 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C2
+mode: bus
+category: Chronobus
+names:
+- ref: '32'
+  end: '2012-09-30'
+  colour: '#F47C24'
+  termini:
+  - Bout des Landes
+  - Commerce
+  notes: Remplacée par la ligne C2.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: C2
+  start: '2012-10-01'
+  colour: '#F4832F'
+  text_colour: '#FFFFFF'
+  termini:
+  - Le Cardo
+  - Gare Sud
+  sources:
+  - wp-chronobus
+  - http://www.nantesmetropole.fr/institution-metropolitaine/institution/de-nouveaux-tramways-et-des-transports-jusqu-a-2h30-le-vendredi-soir-institution-92434.kjsp?RH=WEB_FR
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf
+length_km: 8.5
+stops_count: 29
+history:
+- text: La ligne C2 a remplacé l'ancienne ligne 32 entre Le Cardo et Commerce. Elle fut prolongée à Gare Sud à la
+    rentrée 2017 afin de créer un nouvel accès direct à la gare pour les voyageurs venant des quartiers Nord. La
+    combinaison des lignes C2 et C3 permet également une liaison alternative à la ligne 1 pour relier la gare au
+    centre-ville. Ce prolongement a également permis à la ligne C2 de changer de dépôt, passant ainsi du dépôt de
+    Trentemoult à celui de St-Herblain, après une période transitoire entre la rentrée 2016 et la rentrée 2017,
+    ou la ligne était exploitée par ces 2 dépôts.
+  sources:
+  - wp-chronobus
+  - http://www.nantesmetropole.fr/institution-metropolitaine/institution/de-nouveaux-tramways-et-des-transports-jusqu-a-2h30-le-vendredi-soir-institution-92434.kjsp?RH=WEB_FR
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf

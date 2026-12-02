@@ -1,0 +1,28 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '12'
+mode: bus
+category: Bus
+names:
+- ref: '12'
+  start: '1985-04-15'
+  colour: '#A0D9F7'
+  text_colour: '#000000'
+  termini:
+  - Beauséjour
+  - Jules Verne
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 12.1
+stops_count: 37
+description: La ligne 12 est une ligne reliant le quartier Jules Verne (à proximité de la Zone Commerciale Paridis)
+  et le pôle multimodal de Beauséjour en passant par le centre et l'axe principal Nord-Sud (Rues Paul Bellamy et
+  Robert Schuman).
+history:
+- text: Au départ, la ligne 12 circulait entre Forum d'Orvault et Colinière. Puis, en 2009 a été instauré une desserte
+    partielle du terminus Jules Verne commun avec la ligne 11 ; ce terminus partiel est devenu le terminus de la
+    ligne 12 en 2014. En 2010, la ligne a été limitée à Beauséjour à l'ouest et, en 2017, a pris fin la desserte
+    de la Gare Nord, en prévision des travaux de réaménagement de la gare.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

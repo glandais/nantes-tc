@@ -1,0 +1,18 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 92-2013
+mode: bus
+category: Bus
+names:
+- ref: '92'
+  end: '2013-08-25'
+  colour: '#C0D434'
+  termini:
+  - Toutes-Aides
+  - Thouaré-sur-Loire (actuel Clairais)
+  notes: Remplacée en partie par la ligne C7.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- C7

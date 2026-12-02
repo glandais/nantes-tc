@@ -1,0 +1,25 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: E1
+mode: bus
+category: Express
+names:
+- ref: E1
+  start: '2007-08-27'
+  colour: '#E2001A'
+  text_colour: '#FFFFFF'
+  termini:
+  - Couëron Océan
+  - Gare Maritime
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 15.8
+stops_count: 13
+description: La ligne part de la station de la ligne 1 Gare Maritime, passe par la Gare de Chantenay puis part vers
+  Couëron via la RD 107.
+history:
+- text: La ligne Express Couëron (Gare Maritime <> Mairie de Couëron), aujourd'hui E1, fut prolongée à un nouvel
+    arrêt, Couëron en 2013, qui devient Couëron Océan en 2015.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

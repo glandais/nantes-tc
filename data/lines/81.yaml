@@ -1,0 +1,26 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '81'
+mode: bus
+category: Bus
+names:
+- ref: '81'
+  start: '1978-09-04'
+  colour: '#5AC4C4'
+  text_colour: '#FFFFFF'
+  termini:
+  - Mendès France – Bellevue
+  - Gare Maritime
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 16.9
+stops_count: 41
+description: La ligne 81 relie 2 stations de la ligne 1 (Mendès France – Bellevue et Gare Maritime), en desservant
+  les villes de Saint-Herblain et d'Indre.
+history:
+- text: Avant 2003, la ligne allait jusqu'à Commerce, puis elle a été limitée à Gare Maritime cette année-là. Également,
+    en 2013, son tracé dans Saint-Herblain a été légèrement modifié avec le prolongement de la ligne 73 (remplacée
+    par la ligne 50) à Basse-Indre.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

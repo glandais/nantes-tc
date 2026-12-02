@@ -1,0 +1,43 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '50'
+mode: bus
+category: Bus
+names:
+- ref: '73'
+  start: '1978-09-04'
+  end: '2015-08-23'
+  colour: '#FFF100'
+  termini:
+  - Basse-Indre
+  - Rivière
+  notes: Remplacée par la ligne 50.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '50'
+  start: '2015-08-24'
+  colour: '#FFF100'
+  text_colour: '#000000'
+  termini:
+  - Basse-Indre
+  - Porte de La Chapelle
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2020-2021
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+length_km: 16.7
+stops_count: 46
+description: La ligne 50 est une ligne périphérique qui relie la commune d'Indre à la porte de La Chapelle, en desservant
+  les trois terminus des lignes de tramway 1, 2 et 3, la zone commerciale d'Atlantis, la zone d'activités d'Armor,
+  le dépôt de Saint-Herblain de la SEMITAN, la zone commerciale du Sillon de Bretagne et la zone commerciale d'Orvault
+  – Grand Val.
+history:
+- text: Elle a remplacé la ligne 73, datant du 4 septembre 1978. Le terminus nord Rivière a été renommé Porte de
+    la Chapelle en 2017.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2020-2021
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

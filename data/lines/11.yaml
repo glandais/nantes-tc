@@ -1,0 +1,47 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '11'
+mode: bus
+category: Bus
+names:
+- ref: '11'
+  start: '1958-01-26'
+  colour: '#E9C389'
+  text_colour: '#000000'
+  termini:
+  - Tertre
+  - Perray
+  sources:
+  - wp-bus
+  - https://semitan.tan.fr/la-rentree-2019-2020
+  - https://actu.fr/pays-de-la-loire/nantes_44109/bus-et-tramways-a-nantes-la-tan-decale-sa-rentree-de-nouveaux-horaires-lundi-2-novembre_35815256.html
+  - https://semitan.tan.fr/la-rentree-2020-2021
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-quai-de-la-fosse-la-voie-bus-cyclistes-fait-reagir-635019c8-de2c-11ea-a4db-c836267eff31
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-bus-surcharges-l-offre-va-evoluer-a-partir-du-2-novembre-b264745e-139d-11eb-be1e-263096f07ad9
+length_km: 14.7
+stops_count: 45
+description: La ligne 11 est une ligne reliant la Zone Commerciale Paridis (à l'arrêt Perray) et la station Tertre
+  du Tramway au sud du quartier de Preux, en passant par l'hyper-centre.
+history:
+- text: 'Elle est la plus ancienne ligne de bus du réseau TAN encore en service (inaugurée le 26 janvier 1958).
+    Elle circulait, en 2009, entre Mendès France – Bellevue et Jules Verne, actuel terminus de la ligne 12. En 2011,
+    avec la suppression de la ligne 24, Tertre devient le nouveau terminus ouest de la ligne 11, et, en 2012, année
+    de création de la ligne C1, Perray devient son terminus est. En 2012 également, l''indice de la ligne change
+    de couleur, passant du mauve au marron. Le 26 août 2019, lors de la rentrée du réseau TAN, le tracé de la ligne
+    est modifié dans le secteur Commerce : la ligne emprunte désormais le cours Olivier-de-Clisson afin de desservir
+    un nouvel arrêt Square Daviais. À la rentrée 2020 (qui a lieu exceptionnellement le 2 novembre 2020 à cause
+    de la crise sanitaire), le tracé de la ligne 11 est modifié entre les arrêts Square Daviais et René Bouhier
+    : le tracé de déviation entre ces 2 arrêts via le Quai de la Fosse est pérennisé, et la ligne ne passera donc
+    plus par la Place Graslin, . Par ailleurs, une voie de bus provisoire a été installée sur le quai de la Fosse
+    le 11 août 2020 afin de faciliter le passage des bus de la ligne 11 et des vélos sur cet axe très fréquenté.
+    Malgré les nombreuses critiques à sa mise en place, Nantes Métropole annonce le 1 février 2021 que la voie bus
+    dans le sens entrant est finalement pérennisée, et celle dans le sens sortant est retirée afin de remettre une
+    voie supplémentaire à la circulation générale.'
+  sources:
+  - wp-bus
+  - https://semitan.tan.fr/la-rentree-2019-2020
+  - https://actu.fr/pays-de-la-loire/nantes_44109/bus-et-tramways-a-nantes-la-tan-decale-sa-rentree-de-nouveaux-horaires-lundi-2-novembre_35815256.html
+  - https://semitan.tan.fr/la-rentree-2020-2021
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-quai-de-la-fosse-la-voie-bus-cyclistes-fait-reagir-635019c8-de2c-11ea-a4db-c836267eff31
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-bus-surcharges-l-offre-va-evoluer-a-partir-du-2-novembre-b264745e-139d-11eb-be1e-263096f07ad9

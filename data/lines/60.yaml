@@ -1,0 +1,26 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '60'
+mode: bus
+category: Bus
+names:
+- ref: '60'
+  start: '2018-08-27'
+  colour: '#F8EA22'
+  text_colour: '#000000'
+  termini:
+  - Vertou
+  - Quintaine
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 6.9
+stops_count: 18
+description: La ligne 60 est une ligne périphérique de l'est de Nantes reliant les communes de Basse-Goulaine et
+  de Vertou, via la RD 319 et la Gare de Vertou.
+history:
+- text: Avec la création de la ligne C9 en 2018, la branche de la ligne 29 entre Basse-Goulaine et La Herdrie est
+    supprimée et remplacée en partie par la ligne 60. De plus elle reprend l'ancien tracé de la ligne 42 entre Parc
+    Bel Air et Chapeau Berger. Cette dernière passe par Bignonnet à présent.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

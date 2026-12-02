@@ -1,0 +1,26 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: LS
+mode: bus
+category: Luciole / nuit
+names:
+- ref: LS
+  start: '2019-09-07'
+  colour: '#169F75'
+  text_colour: '#000000'
+  termini:
+  - (Circulaire) Hangar à Bananes
+  - via Hôtel Dieu, Gare Sud, Haubans, Beaulieu, Greneraie, Joliverie, La Carrée, Espace Diderot, Mairie de Rezé
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 18.2
+stops_count: 40
+description: Le circuit part des boîtes de nuit du Hangar à bananes et remonte vers l'Hôtel-Dieu par le Boulevard
+  de la Prairie-au-Duc et le Pont Haudaudine. Il emprunte ensuite l'Allée Baco vers la Gare Sud, suit la ligne 5
+  jusqu'à Conservatoire, puis suit la ligne 4 jusqu'à Joliverie et la ligne 30 jusqu'à Seil en desservant les différents
+  quartiers de Rezé. Il remonte ensuite vers le Hangar à bananes par le Pont des Trois-Continents.
+history:
+- text: Ce circuit, comme la Luciole Nord et la Luciole Ouest, a remplacé l'ancien « circuit du samedi ».
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

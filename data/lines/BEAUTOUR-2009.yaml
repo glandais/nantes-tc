@@ -1,0 +1,18 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: BEAUTOUR-2009
+mode: bus
+category: Navette
+names:
+- ref: BEAUTOUR
+  start: '2008-01-21'
+  end: '2009-08-24'
+  colour: '#1172B1'
+  termini:
+  - Poste de Beautour
+  - Vertou via Cimetière de Beautour, Maraîchers, Cale de Beautour, Trois Métairies, Europe
+  notes: Navette desservant le quartier de Beautour à Vertou (desservi auparavant par les lignes 28 et 42). Fermée
+    par manque de fréquentation et reprise par le TAD Vertou.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20110823024404/http://tanexpress.free.fr/lignestan/navette_beautour/
+  - https://nantes.maville.com/actu/actudet_-15-lignes-de-bus-sur...-des-voies-de-garage-_loc-1039171_actu.Htm

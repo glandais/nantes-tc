@@ -1,0 +1,25 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: E5
+mode: bus
+category: Express
+names:
+- ref: E5
+  start: '2004-08-23'
+  colour: '#E2001A'
+  text_colour: '#FFFFFF'
+  termini:
+  - Fac de Droit
+  - Carquefou
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 12.2
+stops_count: 12
+description: La ligne relie les Facultés à Carquefou, en passant par l'Autoroute A11.
+history:
+- text: L'Express Carquefou reliait, lors de son ouverture, le terminus de la ligne 1 Beaujoire à Carquefou. Puis,
+    en 2011, elle a été prolongée à Haluchère – Batignolles, avant de voir son itinéraire modifié en 2013, afin
+    de relier Carquefou aux Facultés via l'Autoroute A11.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

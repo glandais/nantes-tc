@@ -1,0 +1,36 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '86'
+mode: bus
+category: Bus
+names:
+- ref: '86'
+  start: '1978-09-04'
+  colour: '#16C0F3'
+  text_colour: '#FFFFFF'
+  termini:
+  - Bout des Pavés
+  - La Chapelle – Aulnay
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20181121030043/http://omnibus-nantes.fr:80/reseau_tan/vehicules/parc/
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2020-2021
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-bus-surcharges-l-offre-va-evoluer-a-partir-du-2-novembre-b264745e-139d-11eb-be1e-263096f07ad9
+length_km: 11.4
+stops_count: 35
+description: Elle relie la route de Rennes (arrêt Bout des Pavés) à la Chapelle-sur-Erdre, en passant par l'Hippodrome
+  du Petit Port et les Facultés.
+history:
+- text: 'En 2007, avec le prolongement de la ligne 73 (remplacée par la ligne 50) à Rivière (aujourd''hui Porte
+    de la Chapelle), le tracé de la ligne 86 a été modifié pour la faire passer par Recteur – Schmitt et non plus
+    par Santos – Dumont et le nouveau tracé de la ligne 73. Au niveau de la Chapelle, les terminus des lignes 86
+    et 96 ont été également inversés cette année-là : la ligne 96 effectue son terminus à L''Aulnay et la ligne
+    86 soit à Coutancière, soit à Perrière, branche nouvellement crée, qui fut prolongée à La Chapelle – Aulnay
+    en 2014. En 2019, avec le nouveau contrat d''affrétement, la ligne 86 a changé d''exploitant, et passe ainsi
+    des Transports Brodu au dépôt de St-Herblain de la Semitan.'
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20181121030043/http://omnibus-nantes.fr:80/reseau_tan/vehicules/parc/
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2020-2021
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-bus-surcharges-l-offre-va-evoluer-a-partir-du-2-novembre-b264745e-139d-11eb-be1e-263096f07ad9

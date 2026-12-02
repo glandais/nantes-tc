@@ -1,0 +1,22 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 31-2006
+mode: bus
+category: Bus
+names:
+- ref: '31'
+  end: '2006-11-05'
+  colour: '#74BC44'
+  termini:
+  - Trentemoult
+  - Gare SNCF Sud via La Carrée
+  notes: Remplacée par les lignes 30 (de Trentemoult à La Carrée), 94 (actuelle ligne C4) (de La Carrée à Pirmil)
+    et 24 (de Pirmil à Gare SNCF Sud) lors du lancement de la ligne 4.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://web.archive.org/web/20070102235456/http://tanexpress.free.fr/dossiers/rentrees2006/06_11_2006.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- '30'
+- C4
+- '4'

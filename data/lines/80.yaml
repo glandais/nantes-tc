@@ -1,0 +1,35 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '80'
+mode: bus
+category: Bus
+names:
+- ref: '83'
+  end: '2013-08-25'
+  colour: '#78BC44'
+  termini:
+  - Fac de Droit
+  - Chassay / Bellevue (Sainte-Luce)
+  notes: Remplacée par la ligne 80.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '80'
+  start: '2013-08-26'
+  colour: '#FFF100'
+  text_colour: '#000000'
+  termini:
+  - Fac de Droit
+  - Chassay / Bellevue (Sainte-Luce)
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 10.9
+stops_count: 29
+description: La ligne 80 est une ligne périphérique qui relie Sainte-Luce-sur-Loire aux Facultés en passant par
+  le pôle d'échanges Haluchère – Batignolles et par le périphérique entre la porte de la Beaujoire et de la Chapelle.
+history:
+- text: Elle a remplacé la ligne 83, datant du 1 septembre 1980.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

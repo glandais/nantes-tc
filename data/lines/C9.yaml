@@ -1,0 +1,49 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C9
+mode: bus
+category: Chronobus
+names:
+- ref: '29'
+  start: '1981-09-07'
+  end: '2018-08-26'
+  colour: '#F6ADCC'
+  termini:
+  - Pirmil
+  - La Herdrie
+  notes: Limitée à Pirmil en 2006. Remplacée par la ligne C9.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '39'
+  start: '2007-08-27'
+  end: '2018-08-26'
+  colour: '#F6ADCC'
+  termini:
+  - Pirmil
+  - Chalonges
+  notes: Remplacée par la ligne C9.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: C9
+  start: '2018-08-27'
+  colour: '#F6ADCC'
+  text_colour: '#000000'
+  termini:
+  - Pirmil
+  - Basse-Goulaine / Chalonges
+  sources:
+  - wp-chronobus
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 8.5
+stops_count: 26
+history:
+- text: La ligne C9 a remplacé les anciennes lignes 29 (entre Pirmil et Grande Ouche (renommé Basse-Goulaine), le
+    reste de la ligne étant repris par la ligne 60) et 39 (entre Pirmil et Chalonges).
+  sources:
+  - wp-chronobus
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

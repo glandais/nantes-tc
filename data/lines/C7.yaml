@@ -1,0 +1,36 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C7
+mode: bus
+category: Chronobus
+names:
+- ref: C7
+  start: '2013-08-26'
+  colour: '#BFD630'
+  text_colour: '#000000'
+  termini:
+  - Souillarderie
+  - Clairais / Trianon
+  sources:
+  - wp-chronobus
+  - https://actu.fr/pays-de-la-loire/nantes_44109/bus-et-tramways-a-nantes-la-tan-decale-sa-rentree-de-nouveaux-horaires-lundi-2-novembre_35815256.html
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-bus-surcharges-l-offre-va-evoluer-a-partir-du-2-novembre-b264745e-139d-11eb-be1e-263096f07ad9
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf
+  - https://semitan.tan.fr/la-rentree-2020-2021
+length_km: 8.9
+stops_count: 26
+history:
+- text: La ligne C7 a remplacé l'ancienne ligne 71 entre Souillarderie et Basse Chênaie, et l'ancienne ligne 92
+    entre Basse Chênaie et Thouaré-sur-Loire, avec la création de 2 nouvelles branches vers Clairais et Trianon.
+    À la rentrée 2020 (qui a lieu exceptionnellement le 2 novembre 2020 à cause de la crise sanitaire), le terminus
+    Clairais est de nouveau desservi en service de nuit (les bus étaient auparavant limités à Centre de Thouaré
+    ou allaient à Trianon après 23 h 00), .
+  sources:
+  - wp-chronobus
+  - https://actu.fr/pays-de-la-loire/nantes_44109/bus-et-tramways-a-nantes-la-tan-decale-sa-rentree-de-nouveaux-horaires-lundi-2-novembre_35815256.html
+  - https://www.ouest-france.fr/pays-de-la-loire/nantes-44000/nantes-bus-surcharges-l-offre-va-evoluer-a-partir-du-2-novembre-b264745e-139d-11eb-be1e-263096f07ad9
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf
+  - https://semitan.tan.fr/la-rentree-2020-2021

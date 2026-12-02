@@ -1,0 +1,17 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: PRAIRIEAUDUC-2006
+mode: bus
+category: Navette
+names:
+- ref: PRAIRIEAUDUC
+  start: '2006-01-30'
+  end: '2006-11-05'
+  colour: '#E47C69'
+  termini:
+  - Vincent Gâche
+  - 'Prairie au Duc{{Lien web |titre=TAN''EXPRESS : Navette Vincent Gâche'
+  notes: Navette effectuant l'essai du futur prolongement de la ligne 58. Remplacée par le prolongement de la ligne
+    58 jusqu'à Prairie au Duc.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084923/http://tanexpress.free.fr/lignestan/navette_prairieauduc/index.html

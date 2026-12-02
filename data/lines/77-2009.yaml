@@ -1,0 +1,16 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 77-2009
+mode: bus
+category: Bus
+names:
+- ref: '77'
+  end: '2009-08-24'
+  colour: '#90DCFC'
+  termini:
+  - Haluchère
+  - Maubreuil Seilleraye
+  notes: Supprimée.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

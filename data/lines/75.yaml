@@ -1,0 +1,47 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '75'
+mode: bus
+category: Bus
+names:
+- ref: '76'
+  end: '2013-08-25'
+  colour: '#E8B474'
+  termini:
+  - Beaujoire
+  - Gachet / Charbonneau
+  notes: Remplacée par la ligne 75.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '72'
+  start: '2013-08-26'
+  end: '2013-08-25'
+  colour: '#F4ACCC'
+  termini:
+  - Facultés
+  - Gachet
+  notes: Remplacée par la ligne 75.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '75'
+  start: '2013-08-26'
+  colour: '#E9C389'
+  text_colour: '#000000'
+  termini:
+  - Facultés
+  - Charbonneau
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 15.2
+stops_count: 30
+description: La ligne 75 part des Facultés, passe par École Centrale – Audencia, par le périphérique, et remonte
+  vers Carquefou par la Beaujoire et Saint-Joseph de Porterie.
+history:
+- text: Cette ligne est le résultat de la fusion des lignes 72 (Facultés ↔ Gachet) et 76 (Beaujoire ↔ Gachet / Charbonneau).
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

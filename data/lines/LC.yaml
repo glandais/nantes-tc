@@ -1,0 +1,29 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: LC
+mode: bus
+category: Luciole / nuit
+names:
+- ref: LC
+  start: '2019-09-07'
+  colour: '#FFFFFF'
+  text_colour: '#000000'
+  termini:
+  - Hangar à Bananes
+  - Chantrerie – Grandes Écoles
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 17.3
+stops_count: 32
+description: Le circuit part des boîtes de nuit du Hangar à bananes, passe par l'ancien M.I.N. via le Quai Président-Wilson,
+  puis remonte vers Commerce en suivant le tracé de la ligne 2. Il emprunte ensuite la Rue de l'Hôtel-de-Ville vers
+  la Place Maréchal-Foch puis redescend vers l'Erdre par la Rue Sully, suit le Quai Henri-Barbusse, remonte vers
+  Michelet et le campus du Petit-Port par le Boulevard Amiral-Courbet, descend à la porte de la Chapelle par le
+  Boulevard Martin Luther King, emprunte le périphéique vers la porte de la Beaujoire, et enfin remonte vers le
+  campus de la Chantrerie en desservant Saint-Joseph de Porterie.
+history:
+- text: La « navette du jeudi » a été renommée « Luciole Chantrerie » en 2019, et a été prolongé au campus de la
+    Chantrerie via l'ancien M.I.N. et le campus du Petit-Port.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

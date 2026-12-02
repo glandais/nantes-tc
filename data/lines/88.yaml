@@ -1,0 +1,37 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '88'
+mode: bus
+category: Bus
+names:
+- ref: '88'
+  start: '1997-08-25'
+  colour: '#A877B2'
+  text_colour: '#FFFFFF'
+  termini:
+  - Château d'Aux
+  - Neustrie
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf
+length_km: 17.6
+stops_count: 31
+description: Elle relie le terminus de la ligne 3 Neustrie aux villes de Bouguenais (via la route D751A), Bouaye
+  et La Montagne (arrêt Château d'Aux) en effectuant une boucle entre ces trois villes.
+history:
+- text: 'La ligne reliait autrefois Pirmil à Bouaye (parfois prolongée à Lycée Bouaye selon les services). Puis,
+    en 2001, 2 nouveaux terminus ont été créés : Saint-Léger-les-Vignes et Brains pour desservir les villes du même
+    nom (Lycée Bouaye devient un vrai terminus). Elle a été limitée à Neustrie en 2005, année du prolongement de
+    la ligne 2, et la branche de Lycée Bouaye est prolongée, selon les services, à ZAC des Coteaux, un nouveau terminus
+    créé la même année. Dernière modification en date, son tracé a été légèrement modifié au niveau du Lycée d''Orbigny
+    en 2015, et tous les bus de cette branche effectuent leur terminus à Bouaye Coteaux, nouveau nom de ZAC des
+    Coteaux, depuis 2016. À la rentrée du réseau TAN le 30 août 2021, le tracé de la ligne est complètement revu
+    : elle part toujours de Neustrie mais est prolongée afin de retrouver la route D751A qui lui permet de rejoindre
+    Bouaye via le terminus de la ligne 36 Croix Jeannette. Puis, elle dessert le bourg de cette commune (et la gare
+    en heure de pointe), remonte via le lycée d''Orbigny et la ZAC des Coteaux et rejoint son nouveau terminus Château
+    d''Aux. Ses anciennes branches vers Brains et de Saint-Léger-les-Vignes sont maintenant desservies par la ligne
+    98. La ligne a également changé de couleur, passant du orange au violet.'
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf

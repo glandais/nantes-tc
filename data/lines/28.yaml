@@ -1,0 +1,28 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '28'
+mode: bus
+category: Bus
+names:
+- ref: '28'
+  start: '1980-09-01'
+  colour: '#8DD8F8'
+  text_colour: '#000000'
+  termini:
+  - Pirmil
+  - Vertou
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020
+length_km: 11.3
+stops_count: 26
+towns: Nantes, Saint-Sébastien-sur-Loire et Vertou
+description: Elle relie le pôle d'échanges multimodal Pirmil au centre de Vertou, en passant par la Gare de Saint-Sébastien-Frêne-Rond,
+  la porte de Vertou et le Boulevard de l'Europe.
+history:
+- text: Auparavant, la ligne 28 montait jusqu'à Commerce. Puis, en 2006, lors de la mise en service de la ligne
+    4, son tracé a été modifié, et elle effectue depuis son terminus à Pirmil.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020

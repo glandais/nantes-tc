@@ -1,0 +1,39 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C6
+mode: bus
+category: Chronobus
+names:
+- ref: '22'
+  end: '2013-08-25'
+  colour: '#9C74B4'
+  termini:
+  - Hermeland
+  - Saint-Joseph de Porterie
+  notes: Prolongé de Dervallières à Hermeland en 2012. Remplacée par la ligne C6.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: C6
+  start: '2013-08-26'
+  colour: '#9C75B4'
+  text_colour: '#FFFFFF'
+  termini:
+  - Hermeland
+  - Chantrerie – Grandes Écoles
+  sources:
+  - wp-chronobus
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2020-2021
+length_km: 16
+stops_count: 47
+history:
+- text: La ligne C6 a repris le tracé de l'ancienne ligne 22 (Hermeland ↔ Saint-Joseph de Porterie), puis emprunte
+    un nouvel itinéraire par la Promenade du Couchant et l'arrêt Couchant nouvellement créé, la Rue de la Fontaine
+    Caron, l'arrêt Moulin de Porterie et l'itinéraire de la ligne 75 jusqu'à Chantrerie – Grandes Écoles.
+  sources:
+  - wp-chronobus
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2020-2021

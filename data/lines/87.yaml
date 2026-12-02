@@ -1,0 +1,27 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '87'
+mode: bus
+category: Bus
+names:
+- ref: '87'
+  start: '2013-08-26'
+  colour: '#FBA61C'
+  text_colour: '#000000'
+  termini:
+  - Toutes Aides
+  - Le Halleray
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020
+length_km: 12.3
+stops_count: 33
+description: La ligne 87 relie le quartier de Doulon à Sainte-Luce-sur-Loire et Thouaré-sur-Loire, en suivant la
+  Route de Sainte-Luce par des rues parallèles à celle-ci.
+history:
+- text: Elle a remplacé la ligne 82 (Toutes-Aides ↔ Le Halleray), en reprenant également un petit bout de l'ancienne
+    ligne 75 (Toutes-Aides ↔ Bournière).
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://semitan.tan.fr/la-rentree-2019-2020

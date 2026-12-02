@@ -1,0 +1,20 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: 58-2013
+mode: bus
+category: Bus
+names:
+- ref: '58'
+  end: '2013-08-25'
+  colour: '#F46C54'
+  termini:
+  - Boulevard de Doulon
+  - Prairie au Duc / Hangar à Bananes
+  notes: Prolongée à Prairie au Duc le 6 novembre 2006. Terminus partiel à Hangar à Bananes en 2007. Remplacée en
+    partie par les lignes C3 et C5 en 2013.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+successors:
+- C3
+- C5

@@ -1,0 +1,13 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: THOUARÉ-x
+mode: bus
+category: Navette
+names:
+- ref: THOUARÉ
+  colour: '#1172B1'
+  termini:
+  - ''
+  notes: Navette Thouaré-sur-Loire.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20120716142209/http://tanexpress.free.fr/lignestan/

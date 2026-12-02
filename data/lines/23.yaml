@@ -1,0 +1,27 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '23'
+mode: bus
+category: Bus
+names:
+- ref: '23'
+  start: '1978-09-04'
+  colour: '#04BAEE'
+  text_colour: '#FFFFFF'
+  termini:
+  - Mendès France – Bellevue
+  - Haluchère – Batignolles
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 14.3
+stops_count: 45
+description: La ligne 23 est une ligne reliant 2 pôles majeurs du réseau (Mendès France – Bellevue et Haluchère
+  – Batignolles) par le centre-ville de Nantes.
+history:
+- text: Jusqu'en 2012 la ligne 23 partageait son tracé entre Mellinet et Chocolaterie avec la ligne 21 (actuellement
+    ligne C1). À partir de la rentrée 2012, la ligne 23 est raccourcie de moitié et a pour terminus Commerce. Puis
+    depuis 2013, elle retourne à Haluchère – Batigolles après le réaménagement du pôle multimodal, en reprenant
+    l'ancien tracé de la ligne 52. Son tracé à l'ouest n'a pas changé.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

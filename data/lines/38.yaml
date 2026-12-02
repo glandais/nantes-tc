@@ -1,0 +1,25 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '38'
+mode: bus
+category: Bus
+names:
+- ref: '38'
+  start: '2021-08-30'
+  colour: '#00A651'
+  text_colour: '#FFFFFF'
+  termini:
+  - Aéroport
+  - Greneraie
+  sources:
+  - wp-bus
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf
+length_km: 9.6
+stops_count: 22
+description: La ligne 38 relie les pôles d'échanges Greneraie et Pirmil à l'Aéroport Nantes Atlantique et son parc
+  d'activités.
+history:
+- text: La ligne a été créée à la rentrée 2021 en reprenant le tronçon de la ligne 98 entre Greneraie et l'aéroport
+    et la partie desservie uniquement en heure de pointe de l'ancienne ligne 48.
+  sources:
+  - wp-bus
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf

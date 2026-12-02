@@ -1,0 +1,25 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '97'
+mode: bus
+category: Bus
+names:
+- ref: '97'
+  start: '1980-09-01'
+  colour: '#B19AC9'
+  text_colour: '#FFFFFF'
+  termini:
+  - Trentemoult
+  - Vertou
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 12.4
+stops_count: 34
+description: La ligne 97 relie le dépôt de Trentemoult à Vertou, via Rezé.
+history:
+- text: La ligne était au départ limitée entre 8 Mai et Vertou. Puis, en novembre 2006, avec la création de la ligne
+    4, elle fut prolongée jusqu'à Trentemoult en reprenant l'itinéraire de l'ancienne ligne 38 (Trentemoult ↔ Robinière
+    / L'Aufrère).
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

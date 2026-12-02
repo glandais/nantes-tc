@@ -1,0 +1,25 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '67'
+mode: bus
+category: Bus
+names:
+- ref: '67'
+  start: '2013-08-26'
+  colour: '#2C4393'
+  text_colour: '#FFFFFF'
+  termini:
+  - Centre de Thouaré-sur-Loire
+  - Le Cellier
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 12.2
+stops_count: 16
+towns: Thouaré-sur-Loire, Mauves-sur-Loire et Le Cellier
+description: La ligne 67 relie Thouaré-sur-Loire et Le Cellier via la RD 68.
+history:
+- text: La ligne 67 constitue l'ancienne ligne 49 des autocars départementaux du réseau Lila dont Keolis Atlantique
+    (sous-traitant de la SEMITAN) était déjà l'exploitant.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

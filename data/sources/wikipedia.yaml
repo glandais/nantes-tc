@@ -1,0 +1,112 @@
+wp-bus:
+  type: wikipedia
+  title: Wikipédia — Liste des lignes de bus de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Liste_des_lignes_de_bus_de_Nantes&oldid=239464168
+  revision: 239464168
+  revision_date: '2026-09-13'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-chronobus:
+  type: wikipedia
+  title: Wikipédia — Chronobus
+  url: https://fr.wikipedia.org/w/index.php?title=Chronobus&oldid=239994769
+  revision: 239994769
+  revision_date: '2026-10-02'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-tram:
+  type: wikipedia
+  title: Wikipédia — Tramway de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Tramway_de_Nantes&oldid=241744006
+  revision: 241744006
+  revision_date: '2026-11-28'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-tram1:
+  type: wikipedia
+  title: Wikipédia — Ligne 1 du tramway de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Ligne_1_du_tramway_de_Nantes&oldid=237274775
+  revision: 237274775
+  revision_date: '2026-06-23'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-tram2:
+  type: wikipedia
+  title: Wikipédia — Ligne 2 du tramway de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Ligne_2_du_tramway_de_Nantes&oldid=241803126
+  revision: 241803126
+  revision_date: '2026-11-30'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-tram3:
+  type: wikipedia
+  title: Wikipédia — Ligne 3 du tramway de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Ligne_3_du_tramway_de_Nantes&oldid=239968642
+  revision: 239968642
+  revision_date: '2026-10-01'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-busway:
+  type: wikipedia
+  title: Wikipédia — Busway de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Busway_de_Nantes&oldid=239422223
+  revision: 239422223
+  revision_date: '2026-09-12'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-busway4:
+  type: wikipedia
+  title: Wikipédia — Ligne 4 du Busway de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Ligne_4_du_Busway_de_Nantes&oldid=235339751
+  revision: 235339751
+  revision_date: '2026-04-19'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-busway5:
+  type: wikipedia
+  title: Wikipédia — Ligne 5 du Busway de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Ligne_5_du_Busway_de_Nantes&oldid=241626675
+  revision: 241626675
+  revision_date: '2026-11-24'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-busway8:
+  type: wikipedia
+  title: Wikipédia — Ligne 8 du Busway de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Ligne_8_du_Busway_de_Nantes&oldid=241579890
+  revision: 241579890
+  revision_date: '2026-11-22'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-histoire:
+  type: wikipedia
+  title: Wikipédia — Histoire des transports en commun de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Histoire_des_transports_en_commun_de_Nantes&oldid=240583008
+  revision: 240583008
+  revision_date: '2026-10-21'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-autobus:
+  type: wikipedia
+  title: Wikipédia — Autobus de Nantes
+  url: https://fr.wikipedia.org/w/index.php?title=Autobus_de_Nantes&oldid=241450057
+  revision: 241450057
+  revision_date: '2026-11-18'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-navibus:
+  type: wikipedia
+  title: Wikipédia — Navibus
+  url: https://fr.wikipedia.org/w/index.php?title=Navibus&oldid=241450139
+  revision: 241450139
+  revision_date: '2026-11-18'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0
+wp-tc:
+  type: wikipedia
+  title: Wikipédia — Transports en commun de l'agglomération nantaise
+  url: https://fr.wikipedia.org/w/index.php?title=Transports_en_commun_de_l'agglomération_nantaise&oldid=241444398
+  revision: 241444398
+  revision_date: '2026-11-17'
+  accessed: '2026-12-02'
+  license: CC BY-SA 4.0

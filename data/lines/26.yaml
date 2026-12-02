@@ -1,0 +1,36 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '26'
+mode: bus
+category: Bus
+names:
+- ref: '51'
+  end: '2013-08-25'
+  colour: '#00A651'
+  termini:
+  - Commerce
+  - Jonelière
+  notes: Remplacée par la ligne 26.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '26'
+  start: '2013-08-26'
+  colour: '#00A651'
+  text_colour: '#FFFFFF'
+  termini:
+  - Hôtel de Région
+  - Jonelière
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 13.4
+stops_count: 41
+description: Elle dessert le sud de l'Île de Nantes, le centre-ville et remonte vers le campus du Petit-Port en
+  faisant le tour ouest de l'Hippodrome du Petit Port.
+history:
+- text: Elle est apparue en 2013, résultat de la fusion des lignes 51 (Commerce ↔ Jonelière) et 52 (entre Commerce
+    et Hôtel de Région).
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

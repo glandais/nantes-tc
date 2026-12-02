@@ -1,0 +1,38 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '10'
+mode: bus
+category: Bus
+names:
+- ref: '70'
+  start: '1978-03-06'
+  end: '2015-08-23'
+  colour: '#FFF100'
+  termini:
+  - Gare de Chantenay
+  - Boulevard de Doulon
+  notes: Remplacée par la ligne 10.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '10'
+  start: '2015-08-24'
+  colour: '#FFF100'
+  text_colour: '#000000'
+  termini:
+  - Gare de Chantenay
+  - Boulevard de Doulon
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+length_km: 9.5
+stops_count: 30
+description: La ligne 10 est une ligne périphérique reliant le Boulevard de Doulon à Chantenay sans passer par le
+  centre-ville, via les boulevards de ceinture.
+history:
+- text: Elle a remplacé la ligne 70, datant du 6 mars 1978.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

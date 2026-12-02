@@ -1,0 +1,40 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '78'
+mode: bus
+category: Bus
+names:
+- ref: '99'
+  start: '1981-09-07'
+  end: '2015-08-23'
+  colour: '#FCA41C'
+  termini:
+  - Bac du Pellerin
+  - Neustrie
+  notes: 'Remplacée par la ligne 78.
+
+    |}'
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: '78'
+  start: '2015-08-24'
+  colour: '#FBA61C'
+  text_colour: '#000000'
+  termini:
+  - Bac du Pellerin
+  - Neustrie
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+length_km: 14.8
+stops_count: 38
+description: 'La ligne 78 relie le terminus de la ligne 3 Neustrie aux villes du sud-Loire à l''ouest de Nantes
+  : La Montagne, Saint-Jean-de-Boiseau et Le Pellerin.'
+history:
+- text: Elle a remplacé la ligne 99, datant du 7 septembre 1981.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

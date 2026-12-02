@@ -1,0 +1,53 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: C3
+mode: bus
+category: Chronobus
+names:
+- ref: '56'
+  end: '2012-09-30'
+  colour: '#FBA61C'
+  termini:
+  - Hermeland
+  - Malakoff
+  notes: Remplacée par la ligne C3.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+- ref: C3
+  start: '2012-10-01'
+  colour: '#FBA61C'
+  text_colour: '#000000'
+  termini:
+  - Bio Ouest - Laënnec
+  - Boulevard de Doulon
+  sources:
+  - wp-chronobus
+  - https://semitan.tan.fr/la-rentree-2019-2020
+  - https://www.saint-herblain.fr/La-ville-en-actions/Le-developpement-durable/Les-projets-urbains/ZAC-La-Baule-bd-Charles-Gautier
+  - https://metropole.nantes.fr/actualites/2020/deplacements-stationnement/ligne-5-le-busway
+  - http://omnibus-nantes.fr/reseau_tan/vehicules/parc/
+  - https://web.archive.org/web/20181121030043/http://omnibus-nantes.fr:80/reseau_tan/vehicules/parc/
+  - https://actu.fr/pays-de-la-loire/nantes_44109/nantes-ce-boulevard-est-desormais-ouvert-aux-transports-en-commun_54375859.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 13
+stops_count: 39
+history:
+- text: La ligne C3 a remplacé l'ancienne ligne 56 entre Boulevard de la Baule (aujourd'hui Boulevard Charles-Gautier)
+    et Malakoff. Elle fut prolongée à Boulevard de Doulon en 2013, puis à Armor à la rentrée 2018, dans le cadre
+    du réaménagement du boulevard Charles-Gautier à Saint-Herblain. Auparavant exploitée par du matériel standard
+    (GX 317, GX 317 GNV et GX 327 GNV), la ligne est depuis exploitée par du matériel articulé (Heuliez GX 427 GNV
+    et Iveco Urbanway 18 GNV). Le 10 octobre 2022, son itinéraire est modifié autour de la gare sud avec l'ouverture
+    du nouveau pôle d'échanges. Le 31 août 2026, elle est prolongée d’Armor à Bio Ouest Laënnec, première étape
+    de la desserte de cet hôpital par la C3
+  sources:
+  - wp-chronobus
+  - https://semitan.tan.fr/la-rentree-2019-2020
+  - https://www.saint-herblain.fr/La-ville-en-actions/Le-developpement-durable/Les-projets-urbains/ZAC-La-Baule-bd-Charles-Gautier
+  - https://metropole.nantes.fr/actualites/2020/deplacements-stationnement/ligne-5-le-busway
+  - http://omnibus-nantes.fr/reseau_tan/vehicules/parc/
+  - https://web.archive.org/web/20181121030043/http://omnibus-nantes.fr:80/reseau_tan/vehicules/parc/
+  - https://actu.fr/pays-de-la-loire/nantes_44109/nantes-ce-boulevard-est-desormais-ouvert-aux-transports-en-commun_54375859.html
+  - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

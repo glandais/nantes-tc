@@ -1,0 +1,26 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: '33'
+mode: bus
+category: Bus
+names:
+- ref: '33'
+  start: '2005-08-29'
+  colour: '#F6ADCC'
+  text_colour: '#000000'
+  termini:
+  - Espace Diderot
+  - Robinière / L’Aufrère
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+length_km: 4.7
+stops_count: 17
+description: 'La ligne 33 est une ligne desservant les quartiers sud de Rezé : le Moulin à l''Huile, la Classerie,
+  le Génetais, Ragon et la Robinière.'
+history:
+- text: 'La ligne 33 a remplacé la ligne 37 entre Espace Diderot et Classerie en 2005 (2 arrêts ont été créés pour
+    prolonger cette ligne : Gauguin et Jean Monnet). Puis, avec la création de la ligne 4 en 2006, elle a été prolongée
+    et a repris l''itinéraire de la ligne 38 entre Chapelles et L''Aufrère.'
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php

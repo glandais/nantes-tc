@@ -1,0 +1,43 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: NA
+mode: bus
+category: Navette Aéroport
+names:
+- ref: NA
+  start: '1987-01-02'
+  colour: '#8BD7F8'
+  text_colour: '#FFFFFF'
+  termini:
+  - Hôtel Dieu
+  - Aéroport
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20201116024213/http://omnibus-nantes.fr/reseau_tan/actualite/2020/2020-11-02/
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://actu.fr/pays-de-la-loire/nantes_44109/bus-et-tramways-a-nantes-la-tan-decale-sa-rentree-de-nouveaux-horaires-lundi-2-novembre_35815256.html
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf
+length_km: 11
+stops_count: 4
+description: La ligne part de Commerce, prend l'Allée Baco, dessert le Lieu unique, la Cité des congrès de Nantes
+  et la Gare Sud, puis elle emprunte le Pont de Tbilissi, le Quai André-Morice, le Pont Général-Audibert, le Boulevard
+  Gustave-Roch, le Pont des Trois-Continents, la Route de Pornic, le périphérique avant de rejoindre l'Aéroport
+  de Nantes-Atlantique via la RD 85.
+history:
+- text: La ligne, autrefois nommée "TAN'Air" (et numérotée en interne 09), n'a pas eu de changements notables sur
+    son tracé, ne serait-ce qu'elle a desservi entre 2010 (après la fermeture de la ligne 37) et 2016 (avant l'ouverture
+    de la ligne 48) le terminus du tramway Neustrie afin de le relier à l'aéroport (on pouvait d'ailleurs l'emprunter
+    avec un titre TAN entre Neustrie et l'aéroport pendant cette période). Puis elle a arrêté de desservir Neustrie
+    à partir de 2016, et adopte donc un tracé direct entre le centre-ville et l'aéroport. Au fil des années, elle
+    a reçu de nombreux types de matériels comme des Gruau MG 36, des GX 117, des GX 317 GNV ou des Urbanway 12 GNV
+    actuellement en circulation. À la rentrée 2020 (qui a lieu exceptionnellement le 2 novembre 2020 à cause de
+    la crise sanitaire), le terminus Commerce situé auparavant Quai Brancas est déplacé à un nouvel arrêt créé à
+    côté de la Place de la Petite-Hollande en raison de la fermeture du Quai Brancas. Le terminus Nantes Atlantique
+    a été renommé Aéroport à la rentrée du réseau TAN le 30 août 2021. À partir de la rentrée 2023, la ligne est
+    raccourcie à Hôtel Dieu et ne dessert plus Commerce. Depuis le mois de mars 2026, l'arrêt "Gare Sud" vers l'aéroport
+    est déplacé dans nouvelle gare routière de la Gare de Nantes.
+  sources:
+  - wp-bus
+  - https://web.archive.org/web/20201116024213/http://omnibus-nantes.fr/reseau_tan/actualite/2020/2020-11-02/
+  - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
+  - https://actu.fr/pays-de-la-loire/nantes_44109/bus-et-tramways-a-nantes-la-tan-decale-sa-rentree-de-nouveaux-horaires-lundi-2-novembre_35815256.html
+  - https://metropole.nantes.fr/files/live/sites/metropolenantesfr/files/assemblees/deliberations/conseil-metropolitain/2021/04-09/compte_rendu_seance_09_04_21.pdf

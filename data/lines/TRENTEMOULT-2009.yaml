@@ -1,0 +1,22 @@
+# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+id: TRENTEMOULT-2009
+mode: bus
+category: Navette
+names:
+- ref: TRENTEMOULT
+  start: '2005-12-20'
+  end: '2009-08-24'
+  colour: '#FC9C04'
+  termini:
+  - Trentemoult
+  - Trentemoult ─ Roquios
+  notes: Navette circulaire permettant de relier l'arrêt de bus Trentemoult au terminus du Navibus Loire Trentemoult
+    ─ Roquios, en passant par les deux parc relais (à côté du dépôt TAN et sur le port de Trentemoult), la zone
+    commerciale d'Atout Sud et le village de Trentemoult (arrêt à la demande dans cette zone). Assurée en Gruau
+    Microbus et en Heuliez GX 117.
+  sources:
+  - wp-bus
+  - http://web.archive.org/web/20070104054021/http://tanexpress.free.fr/lignestan/index.html
+  - http://infotransports.free.fr/infos/2005.htm
+  - https://www.nantes-citoyennete.com/wp-content/uploads/2016/04/090210contrib_Bourgeau_navettes.pdf
+  - http://omnibus-nantes.fr/photo.php?table=IMG&photo=2115
