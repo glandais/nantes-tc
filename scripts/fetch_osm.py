@@ -15,9 +15,11 @@ import json
 import sys
 from datetime import date
 
-from common import BBOX, DATA, http_get, rnd, simplify, write_json
+from common import BBOX, CACHE, DATA, http_get, rnd, simplify, write_json
 
 OVERPASS = "https://overpass-api.de/api/interpreter"
+# Serveurs de secours (même base, historique compris)
+MIRRORS = [OVERPASS, "https://overpass.private.coffee/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
 
 # Un instantané par an, au 1er octobre : après les restructurations de rentrée (fin août).
 DEFAULT_DATES = [f"{y}-10-01" for y in range(2012, 2026)]
@@ -99,10 +101,21 @@ def main(days: list[str]) -> None:
         if out.exists():
             print(f"{day}: déjà présent")
             continue
-        raw = json.loads(http_get(OVERPASS, data={"data": query(day)}, cache_name=f"overpass-{day}.json"))
+        raw = None
+        for url in MIRRORS:
+            try:
+                raw = json.loads(http_get(url, data={"data": query(day)}, cache_name=f"overpass-{day}.json", retries=2))
+                if "error" in raw.get("remark", ""):  # réponse partielle (délai dépassé) : on la rejette
+                    (CACHE / "http" / f"overpass-{day}.json").unlink()
+                    raise RuntimeError(raw["remark"])
+                break
+            except (RuntimeError, ValueError) as exc:
+                print(f"{day}: {url} en échec ({str(exc)[:80]})", flush=True)
+        if raw is None:
+            continue
         fc = convert(raw, day)
         write_json(out, fc, compact=True)
-        print(f"{day}: {len(fc['features'])} relations")
+        print(f"{day}: {len(fc['features'])} relations", flush=True)
 
 
 if __name__ == "__main__":
