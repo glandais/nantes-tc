@@ -1,0 +1,54 @@
+# Saisi à la main d'après Wikipédia (révisions figées dans data/sources/wikipedia.yaml).
+id: tram-2
+mode: tram
+category: Tramway
+names:
+- ref: '2'
+  start: '1992-09-07'
+  end: '1992-12-18'
+  termini: [Trocardière, Commerce]
+  via: [Trocardière, Pirmil, Commerce]
+  notes: Mise en service de la deuxième ligne.
+  sources: [wp-tram2, wp-tram]
+- ref: '2'
+  start: '1992-12-19'
+  end: '1993-09-05'
+  termini: [Trocardière, 50 Otages]
+  via: [Trocardière, Pirmil, Commerce, 50 Otages]
+  sources: [wp-tram2]
+- ref: '2'
+  start: '1993-09-06'
+  end: '1994-03-13'
+  termini: [Trocardière, École Centrale – Sup de Co]
+  via: [Trocardière, Pirmil, Commerce, 50 Otages, École Centrale - Audencia]
+  sources: [wp-tram2]
+- ref: '2'
+  start: '1994-03-14'
+  end: '1994-08-28'
+  termini: [Trocardière, Bourgeonnière]
+  via: [Trocardière, Pirmil, Commerce, 50 Otages, Bourgeonnière]
+  sources: [wp-tram2]
+- ref: '2'
+  start: '1994-08-29'
+  end: '2005-08-28'
+  termini: [Trocardière, Orvault – Grand Val]
+  via: [Trocardière, Pirmil, Commerce, 50 Otages, Orvault - Grand Val]
+  sources: [wp-tram2]
+- ref: '2'
+  start: '2005-08-29'
+  end: '2007-08-26'
+  termini: [Neustrie, Orvault – Grand Val]
+  via: [Neustrie, Trocardière, Pirmil, Commerce, 50 Otages, Orvault - Grand Val]
+  notes: Prolongement au sud jusqu'à Neustrie (Bouguenais).
+  sources: [wp-tram2, wp-tram]
+- ref: '2'
+  start: '2007-08-27'
+  termini: [Gare de Pont-Rousseau, Orvault – Grand Val]
+  via: [Gare de Pont Rousseau, Pirmil, Commerce, 50 Otages, Orvault - Grand Val]
+  notes: Inversion des lignes 2 et 3 au sud-Loire ; la ligne 2 est limitée au nouveau terminus Gare de Pont-Rousseau.
+  sources: [wp-tram2, wp-tram]
+history:
+- text: Tronçons ouverts — Trocardière ↔ Commerce (7/9/1992), Commerce ↔ 50 Otages (19/12/1992), 50 Otages ↔ École
+    Centrale (6/9/1993), École Centrale ↔ Bourgeonnière (14/3/1994), Bourgeonnière ↔ Orvault – Grand Val (29/8/1994),
+    Trocardière ↔ Neustrie (29/8/2005). Le 27 août 2007, les lignes 2 et 3 sont interverties au sud-Loire.
+  sources: [wp-tram2, wp-tram3]

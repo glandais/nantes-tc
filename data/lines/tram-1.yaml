@@ -1,0 +1,60 @@
+# Saisi à la main d'après Wikipédia (révisions figées dans data/sources/wikipedia.yaml).
+# `via` : stations-étapes (noms actuels) servant à reconstituer le tracé sur les voies
+# actuelles pour les années antérieures aux données OpenStreetMap.
+id: tram-1
+mode: tram
+category: Tramway
+names:
+- ref: '1'
+  start: '1985-01-07'
+  end: '1985-02-17'
+  termini: [Commerce, Haluchère]
+  via: [Commerce, Haluchère - Batignolles]
+  notes: Mise en service de la première ligne du tramway moderne, sous la neige.
+  sources: [wp-tram1, wp-tram]
+- ref: '1'
+  start: '1985-02-18'
+  end: '1989-04-21'
+  termini: [Mendès France – Bellevue, Haluchère]
+  via: [Mendès France - Bellevue, Jamet, Commerce, Haluchère - Batignolles]
+  notes: Prolongement de Commerce à Mendès France – Bellevue via Jamet.
+  sources: [wp-tram1]
+- ref: '1'
+  start: '1989-04-22'
+  end: '2000-04-16'
+  termini: [Mendès France – Bellevue, Beaujoire]
+  via: [Mendès France - Bellevue, Jamet, Commerce, Haluchère - Batignolles, Beaujoire]
+  notes: Prolongement de Haluchère à Beaujoire (parc des expositions).
+  sources: [wp-tram1]
+- ref: '1'
+  start: '2000-04-17'
+  end: '2000-08-27'
+  termini: [Mendès France – Bellevue, Beaujoire]
+  via: [Mendès France - Bellevue, Romain Rolland, Jean Moulin, Croix Bonneau, Commerce, Haluchère - Batignolles, Beaujoire]
+  notes: Nouveau tracé dans Bellevue via Jean Moulin, Lauriers et Romain Rolland.
+  sources: [wp-tram1]
+- ref: '1'
+  start: '2000-08-28'
+  end: '2012-09-30'
+  termini: [François Mitterrand, Beaujoire]
+  via: [François Mitterrand, Mendès France - Bellevue, Commerce, Haluchère - Batignolles, Beaujoire]
+  notes: Prolongement à François Mitterrand (Saint-Herblain). Station Jamet rouverte en septembre 2007 comme terminus des renforts.
+  sources: [wp-tram1, wp-tram]
+- ref: '1'
+  start: '2012-10-01'
+  end: '2025-05-22'
+  termini: [François Mitterrand / Jamet, Beaujoire / Ranzay]
+  notes: Pôle Haluchère – Batignolles et branche vers Ranzay (première phase de la connexion des lignes 1 et 2).
+  sources: [wp-tram1, wp-tram]
+- ref: '1'
+  start: '2025-05-23'
+  termini: [François Mitterrand / Jamet, Beaujoire / Babinière]
+  notes: Prolongement de Ranzay à Babinière.
+  sources: [wp-tram1]
+history:
+- text: Lancée le 7 janvier 1985 entre Commerce et Haluchère, la ligne 1 est la première ligne du tramway moderne
+    de Nantes (27 ans après la disparition de l'ancien tramway en 1958). Tronçons ouverts — Commerce ↔ Haluchère
+    (7/1/1985), Mendès France – Bellevue ↔ Commerce via Jamet (18/2/1985), Haluchère ↔ Beaujoire (22/4/1989),
+    Croix Bonneau ↔ Mendès France via Jean Moulin (17/4/2000), Mendès France ↔ François Mitterrand (28/8/2000),
+    Haluchère – Batignolles ↔ Ranzay (1/10/2012), Ranzay ↔ Babinière (23/5/2025).
+  sources: [wp-tram1]

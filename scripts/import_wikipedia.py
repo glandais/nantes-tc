@@ -25,6 +25,8 @@ from wikitext import cited_urls, parse_date, ref_map, strip
 
 LINES = DATA / "lines"
 TRAM_LIKE = {"1", "2", "3", "4", "5", "6", "7", "8"}  # gérés manuellement
+# Lignées fusionnées à la main dans un autre fichier (C5 → data/lines/busway-5.yaml)
+MERGED = {"C5"}
 
 
 def norm_ref(ref: str) -> str:
@@ -255,6 +257,8 @@ def main(force: bool) -> None:
     LINES.mkdir(parents=True, exist_ok=True)
     written = 0
     for lid, lin in sorted(lineages.items()):
+        if lid in MERGED:
+            continue
         path = LINES / f"{_slug(lid)}.yaml"
         if path.exists() and not force:
             continue

@@ -1,0 +1,37 @@
+# Saisi à la main d'après Wikipédia (révisions figées dans data/sources/wikipedia.yaml).
+id: tram-3
+mode: tram
+category: Tramway
+names:
+- ref: '3'
+  start: '2000-08-28'
+  end: '2004-04-04'
+  termini: [Plaisance, Hôtel Dieu]
+  via: [Plaisance, Commerce, Hôtel Dieu]
+  notes: Mise en service de la troisième ligne, qui reprend l'itinéraire de la ligne 2 en centre-ville.
+  sources: [wp-tram3, wp-tram]
+- ref: '3'
+  start: '2004-04-05'
+  end: '2007-08-26'
+  termini: [Sillon de Bretagne, Hôtel Dieu]
+  via: [Sillon de Bretagne, Plaisance, Commerce, Hôtel Dieu]
+  notes: Prolongement de cinq stations jusqu'à Sillon de Bretagne (Saint-Herblain).
+  sources: [wp-tram3, wp-tram]
+- ref: '3'
+  start: '2007-08-27'
+  end: '2009-01-04'
+  termini: [Sillon de Bretagne, Neustrie]
+  via: [Sillon de Bretagne, Plaisance, Commerce, Pirmil, Trocardière, Neustrie]
+  notes: Inversion avec la ligne 2 au sud-Loire ; la ligne 3 dessert désormais Neustrie.
+  sources: [wp-tram3, wp-tram]
+- ref: '3'
+  start: '2009-01-05'
+  termini: [Marcel Paul, Neustrie]
+  via: [Marcel Paul, Sillon de Bretagne, Plaisance, Commerce, Pirmil, Trocardière, Neustrie]
+  notes: Prolongement de 600 m jusqu'à Marcel Paul, près du dépôt de Saint-Herblain.
+  sources: [wp-tram3, wp-tram]
+history:
+- text: Tronçons — Commerce ↔ Trocardière (ouvert le 7/9/1992 pour la ligne 2), Commerce ↔ Plaisance (28/8/2000),
+    Plaisance ↔ Sillon de Bretagne (5/4/2004), Trocardière ↔ Neustrie (29/8/2005, ligne 2 puis ligne 3 à partir du
+    27/8/2007), Sillon de Bretagne ↔ Marcel Paul (5/1/2009).
+  sources: [wp-tram3]

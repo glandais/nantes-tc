@@ -1,7 +1,7 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
-id: C5
-mode: bus
-category: Chronobus
+# Fusion manuelle : Chronobus C5 (généré depuis Wikipédia) devenu Busway 5 le 27 février 2020.
+id: busway-5
+mode: busway
+category: Busway
 names:
 - ref: C5
   start: '2013-08-26'
@@ -18,8 +18,24 @@ names:
   - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
   - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf
   - https://semitan.tan.fr/la-rentree-2019-2020
-length_km: 6
-stops_count: 15
+- ref: '5'
+  start: '2020-02-27'
+  end: '2022-10-09'
+  termini:
+  - Gare Sud
+  - Hangar à Bananes
+  notes: La ligne C5 devient la ligne 5 du Busway (même itinéraire).
+  sources:
+  - wp-busway5
+  - https://actu.fr/pays-de-la-loire/nantes_44109/nantes-entre-gare-le-hangar-bananes-ligne-c5-devient-une-ligne-busway-ce-jeudi_31687270.html
+- ref: '5'
+  start: '2022-10-10'
+  termini:
+  - Gare Sud
+  - Hangar à Bananes
+  notes: Nouveau tracé Gare Sud ↔ Haubans, remplaçant le passage par le mail Pablo-Picasso.
+  sources:
+  - wp-busway5
 history:
 - text: La ligne C5 a remplacé l'ancienne ligne 58 entre Quai des Antilles et Vincent Gâche, et l'ancienne ligne
     24 entre Rondeau (renommé Conservatoire) et Gare SNCF Sud (renommé Gare Sud). Entre Vincent Gâche et Conservatoire,

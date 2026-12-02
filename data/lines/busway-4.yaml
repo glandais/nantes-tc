@@ -1,0 +1,17 @@
+# Saisi à la main d'après Wikipédia (révisions figées dans data/sources/wikipedia.yaml).
+id: busway-4
+mode: busway
+category: Busway
+names:
+- ref: '4'
+  start: '2006-11-06'
+  termini: [Foch – Cathédrale, Porte de Vertou]
+  geometry_from: earliest  # tracé inchangé depuis l'ouverture : on réutilise le plus ancien tracé OSM
+  notes: Mise en service du Busway (bus à haut niveau de service en site propre).
+  sources: [wp-busway4, wp-busway]
+history:
+- text: La ligne 4 est inaugurée les 4 et 5 novembre 2006 et mise en service le 6 novembre 2006 entre Foch –
+    Cathédrale et Porte de Vertou. Son lancement s'accompagne d'une restructuration du réseau de bus du sud-est
+    (suppression des lignes 26, 31, 38, 39…).
+  sources: [wp-busway4, wp-bus]
+successors: []
