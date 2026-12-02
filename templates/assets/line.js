@@ -37,7 +37,7 @@
     const kind = info.geo.kind === "rails" ? "reconstitué sur les voies de tram actuelles (OSM)" :
       info.geo.kind === "gtfs" ? "GTFS Naolib" : "OpenStreetMap";
     document.getElementById("geoinfo").innerHTML = `Source : ${kind}, ${TC.frDate(info.geo.snapshot)}` +
-      (info.geo.approx ? " — <b>approximatif</b>" + (info.geo.kind !== "rails" ? ` (instantané d'une autre année)` : "") : "");
+      (info.geo.approx ? " — <b>approximatif</b>" + (info.geo.as_ref ? ` (tracé encore enregistré sous le n° ${info.geo.as_ref})` : info.geo.kind !== "rails" ? ` (instantané d'une autre année)` : "") : "");
     const box = document.getElementById("stops");
     box.replaceChildren();
     const variants = info.variants && info.variants.length ? info.variants :

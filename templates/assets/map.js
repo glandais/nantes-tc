@@ -83,9 +83,10 @@
   }
 
   function popup(l, d) {
-    const src = l.geo ? `${l.geo.kind === "rails" ? "reconstitué sur les voies" : l.geo.kind === "gtfs" ? "GTFS" : "OSM"} ${TC.frDate(l.geo.snapshot)}${l.geo.approx ? " (approximatif)" : ""}` : "";
+    const src = l.geo ? `${l.geo.kind === "rails" ? "reconstitué sur les voies" : l.geo.kind === "gtfs" ? "GTFS" : "OSM"} ${TC.frDate(l.geo.snapshot)}${l.geo.approx ? " (approximatif)" : ""}${l.geo.as_ref ? ` — tracé encore enregistré sous le n° ${l.geo.as_ref}` : ""}` : "";
+    const ts = l.termini_source ? `<br><small>Terminus : liste saisonnière archivée (${l.termini_source})</small>` : "";
     return `<b><span class="badge" style="background:${l.colour};color:${l.text}">${l.ref}</span> ${l.termini.join(" ↔ ")}</b><br>` +
-      `${l.category} · tracé : ${src}<br><a href="ligne/${encodeURIComponent(l.id)}.html">Fiche de la ligne →</a>`;
+      `${l.category} · tracé : ${src || "inconnu"}${ts}<br><a href="ligne/${encodeURIComponent(l.id)}.html">Fiche de la ligne →</a>`;
   }
 
   function hl(id, on) {

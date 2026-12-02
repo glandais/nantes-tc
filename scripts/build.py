@@ -197,6 +197,30 @@ def load_snapshots() -> list[Snapshot]:
     return snaps
 
 
+def load_seasons() -> list[dict]:
+    """Listes de lignes par service saisonnier (sources archivées), indexées par numéro."""
+    out = []
+    for path in sorted((DATA / "seasons").glob("*.yaml")):
+        d = yaml.safe_load(path.read_text(encoding="utf-8"))
+        idx = {}
+        for l in d["lines"]:
+            r = norm_ref(str(l["ref"]))
+            if not r:
+                continue
+            key = f"T{r}" if r in ("1", "2", "3") else r
+            idx.setdefault(key, l | {"_ref": r})
+        out.append(d | {"by_ref": idx})
+    out.sort(key=lambda d: d["start"])
+    return out
+
+
+def season_for(seasons: list[dict], day: str) -> dict | None:
+    for d in seasons:
+        if d["start"] <= day <= d["end"]:
+            return d
+    return None
+
+
 def snapshot_source_id(s: Snapshot) -> str:
     return f"{s.kind}-{s.day}"
 
@@ -351,6 +375,7 @@ def build(clean: bool = True) -> None:
     years = year_dates(snaps)
     rails = RailGraph(DATA / "osm" / "infra" / "tram.geojson") if (DATA / "osm" / "infra" / "tram.geojson").exists() else None
     sources = load_sources(snaps, rails)
+    seasons = load_seasons()
 
     # couleurs actuelles officielles (GTFS) par numéro
     gtfs_colours = {}
@@ -381,13 +406,27 @@ def build(clean: bool = True) -> None:
             lineages[lid] = lin
             by_ref[r] = [p]
 
+    for d in seasons:
+        for r, l in d["by_ref"].items():
+            if r in by_ref:
+                continue
+            lid = f"data-{r}"
+            mode = "tram" if r.startswith("T") and r[1:].isdigit() else "bus"
+            lin = Lineage(lid, mode, "Non documentée", {"id": lid, "auto": True})
+            p = Period(lin, 0, l["_ref"], None, None, l.get("colour"), None, l.get("termini") or [], [], None,
+                       [d["source"]], start_known=False)
+            lin.periods.append(p)
+            lineages[lid] = lin
+            by_ref[r] = [p]
+
     # périodes sans date de début : on prend la première apparition dans les données
     first_seen: dict[str, str] = {}
     last_seen: dict[str, str] = {}
-    for s in snaps:
-        for r in s.by_ref:
-            first_seen.setdefault(r, s.day)
-            last_seen[r] = s.day
+    evidence = [(s.day, r) for s in snaps for r in s.by_ref]
+    evidence += [(d["start"], r) for d in seasons for r in d["by_ref"]] + [(d["end"], r) for d in seasons for r in d["by_ref"]]
+    for day_, r in sorted(evidence):
+        first_seen.setdefault(r, day_)
+        last_seen[r] = day_
     for lin in lineages.values():
         for p in lin.periods:
             if not p.start:
@@ -399,8 +438,8 @@ def build(clean: bool = True) -> None:
         if lin.raw.get("auto"):
             p = lin.periods[0]
             last = last_seen.get(snap_key(p))
-            latest = snaps[-1].day if snaps else None
-            if last and latest and last < max(s.day for s in snaps if s.kind == "osm" or s.kind == "gtfs"):
+            latest = max(s.day for s in snaps) if snaps else None
+            if last and latest and last < latest:
                 # absente des derniers instantanés : considérée disparue après sa dernière apparition
                 p.end = last
 
@@ -422,6 +461,14 @@ def build(clean: bool = True) -> None:
         if snap and key in snap.by_ref and p.active(snap.day):
             fs = snap.by_ref[key]
             return fs, {"kind": snap.kind, "snapshot": snap.day, "source": snapshot_source_id(snap), "approx": False}
+        # données OSM en retard : l'ancien numéro de la même lignée figure encore dans l'instantané
+        if snap and p.index > 0:
+            q = p.lineage.periods[p.index - 1]
+            qk = snap_key(q)
+            if qk != key and qk in snap.by_ref and q.end and \
+                    (date.fromisoformat(snap.day) - date.fromisoformat(iso(q.end, end=True))).days <= 400:
+                return snap.by_ref[qk], {"kind": snap.kind, "snapshot": snap.day, "source": snapshot_source_id(snap),
+                                         "approx": True, "as_ref": q.ref}
         if p.via and rails and day < "2012-10-01":
             try:
                 coords, stops = route_cache(p)
@@ -465,6 +512,7 @@ def build(clean: bool = True) -> None:
     year_index = []
     for y, (day, snap) in years.items():
         lines_out, feats = [], []
+        season = season_for(seasons, day)
         for lin in lineages.values():
             for p in lin.periods:
                 if not p.start and not p.start_known:
@@ -473,15 +521,26 @@ def build(clean: bool = True) -> None:
                     continue
                 fs, geo = geometry_for(p, day, snap)
                 colour, text = colour_of(p)
+                sl = season["by_ref"].get(snap_key(p)) if season else None
+                if sl and not p.colour and sl.get("colour") and not (lin.is_open and snap_key(p) in gtfs_colours):
+                    colour = sl["colour"]
                 # terminus « actuels » (fiche Wikipédia du jour) appliqués à une année ancienne
                 current_termini = (p is lin.current and not p.end and first_snap_day and day < first_snap_day
-                                   and not p.via and (not p.start_known or (iso(p.start) or "") < first_snap_day))
+                                   and p.sources[:1] in (["wp-bus"], ["wp-chronobus"])
+                                   and (not p.start_known or (iso(p.start) or "") < first_snap_day))
                 entry = {
                     "id": lin.id, "ref": p.ref, "mode": lin.mode, "category": lin.category,
                     "colour": colour, "text": text, "termini": [t for t in p.termini if t],
                     "termini_current": bool(current_termini),
                     "geo": geo, "auto": bool(lin.raw.get("auto")),
                 }
+                if sl and sl.get("termini"):
+                    # terminus de l'époque d'après la liste saisonnière archivée
+                    entry["termini"] = sl["termini"]
+                    entry["termini_current"] = False
+                    entry["termini_source"] = season["source"]
+                elif season and len(season["by_ref"]) > 40 and lin.mode != "ferry":
+                    entry["not_in_season"] = season["source"]
                 lines_out.append(entry)
                 if fs:
                     coords = merge_geoms(fs)
@@ -492,6 +551,9 @@ def build(clean: bool = True) -> None:
                                              "variants": main_variants(fs), "stops": all_stops(fs)}
                 else:
                     line_years[lin.id][y] = {"day": day, "period": p.index, "geo": None}
+                if entry.get("termini_source"):
+                    line_years[lin.id][y]["termini"] = entry["termini"]
+                    line_years[lin.id][y]["termini_source"] = entry["termini_source"]
                 break
         stops = {}
         for f in feats:
@@ -503,6 +565,8 @@ def build(clean: bool = True) -> None:
         lines_out.sort(key=sort_key)
         write_json(SITE / "data" / "annee" / f"{y}.json", {
             "year": y, "date": day, "snapshot": snap.day if snap else None,
+            "season": {"source": season["source"], "title": sources.get(season["source"], {}).get("title"),
+                       "url": sources.get(season["source"], {}).get("url")} if season else None,
             "snapshot_kind": snap.kind if snap else None,
             "lines": lines_out,
             "geojson": {"type": "FeatureCollection", "features": feats},
