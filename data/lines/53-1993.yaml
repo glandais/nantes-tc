@@ -1,0 +1,14 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: 53-1993
+mode: bus
+category: Bus
+names:
+- ref: '53'
+  start: '1987-08-31'
+  end: '1993-07-05'
+  colour: '#E60000'
+  termini:
+  - Commerce
+  - Fresche Blanc
+  sources:
+  - omnibus-anciennes

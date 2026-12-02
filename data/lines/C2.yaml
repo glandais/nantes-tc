@@ -1,4 +1,4 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: C2
 mode: bus
 category: Chronobus
@@ -12,8 +12,10 @@ names:
   notes: Remplacée par la ligne C2.
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+  start: '1976-09-06'
 - ref: C2
   start: '2012-10-01'
   colour: '#F4832F'

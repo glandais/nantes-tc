@@ -1,0 +1,15 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: D-2012
+mode: bus
+category: Autre
+names:
+- ref: D
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#CE8B3D'
+  termini:
+  - Commerce
+  - Gesvrine
+  notes: Dernier départ prolongé à La Chapelle-sur-Erdre le samedi.
+  sources:
+  - omnibus-anciennes

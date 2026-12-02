@@ -1,0 +1,63 @@
+tanexpress-ete2005:
+  type: wayback
+  title: TAN'Express — Les lignes du réseau TAN (ete2005)
+  url: https://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
+  original: http://tanexpress.free.fr/lignestan/ete2005/index.html
+  archived: '2007-01-05'
+  accessed: '2026-12-02'
+tanexpress-hiver20052006:
+  type: wayback
+  title: TAN'Express — Les lignes du réseau TAN (hiver20052006)
+  url: https://web.archive.org/web/20070105084506/http://tanexpress.free.fr/lignestan/hiver20052006/index.html
+  original: http://tanexpress.free.fr/lignestan/hiver20052006/index.html
+  archived: '2007-01-05'
+  accessed: '2026-12-02'
+tanexpress-ete2006:
+  type: wayback
+  title: TAN'Express — Les lignes du réseau TAN (ete2006)
+  url: https://web.archive.org/web/20070105084034/http://tanexpress.free.fr/lignestan/ete2006/index.html
+  original: http://tanexpress.free.fr/lignestan/ete2006/index.html
+  archived: '2007-01-05'
+  accessed: '2026-12-02'
+tanexpress-hiver20062007:
+  type: wayback
+  title: TAN'Express — Les lignes du réseau TAN (hiver20062007)
+  url: https://web.archive.org/web/20070105084512/http://tanexpress.free.fr/lignestan/hiver20062007/index.html
+  original: http://tanexpress.free.fr/lignestan/hiver20062007/index.html
+  archived: '2007-01-05'
+  accessed: '2026-12-02'
+tanexpress-hiver20092010:
+  type: wayback
+  title: TAN'Express — Les lignes du réseau TAN (hiver20092010)
+  url: https://web.archive.org/web/20091222170711/http://tanexpress.free.fr:80/lignestan/hiver20092010/
+  original: http://tanexpress.free.fr:80/lignestan/hiver20092010/
+  archived: '2009-12-22'
+  accessed: '2026-12-02'
+tanexpress-ete2010:
+  type: wayback
+  title: TAN'Express — Les lignes du réseau TAN (ete2010)
+  url: https://web.archive.org/web/20100701025450/http://tanexpress.free.fr:80/lignestan/ete2010/
+  original: http://tanexpress.free.fr:80/lignestan/ete2010/
+  archived: '2010-07-01'
+  accessed: '2026-12-02'
+tanexpress-hiver20102011:
+  type: wayback
+  title: TAN'Express — Les lignes du réseau TAN (hiver20102011)
+  url: https://web.archive.org/web/20100822074028/http://tanexpress.free.fr:80/lignestan/hiver20102011/
+  original: http://tanexpress.free.fr:80/lignestan/hiver20102011/
+  archived: '2010-08-22'
+  accessed: '2026-12-02'
+tanexpress-ete2011:
+  type: wayback
+  title: TAN'Express — Les lignes du réseau TAN (ete2011)
+  url: https://web.archive.org/web/20110724022010/http://tanexpress.free.fr:80/lignestan/ete2011/
+  original: http://tanexpress.free.fr:80/lignestan/ete2011/
+  archived: '2011-07-24'
+  accessed: '2026-12-02'
+omnibus-anciennes:
+  type: wayback
+  title: Omnibus Nantes — Anciennes lignes régulières
+  url: https://web.archive.org/web/20220129191611/http://omnibus-nantes.fr/reseau_tan/lignes/lignessupprimees/anciennes_lignes_regulieres.php
+  original: http://omnibus-nantes.fr/reseau_tan/lignes/lignessupprimees/anciennes_lignes_regulieres.php
+  archived: '2022-01-29'
+  accessed: '2026-12-02'

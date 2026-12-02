@@ -1,0 +1,14 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: 61-1985
+mode: bus
+category: Bus
+names:
+- ref: '61'
+  start: 1979-01
+  end: '1985-03-28'
+  colour: '#00CC33'
+  termini:
+  - Chocolaterie
+  - Colinière
+  sources:
+  - omnibus-anciennes

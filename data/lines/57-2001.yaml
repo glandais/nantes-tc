@@ -1,4 +1,4 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: 57-2001
 mode: bus
 category: Bus
@@ -13,6 +13,7 @@ names:
   notes: Permettait de desservir le nouveau Palais de Justice. Supprimée avec l'ouverture de la Passerelle Victor-Schœlcher.
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://web.archive.org/web/20100209081108/http://tanexpress.free.fr/lignestan/ligne57/
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php

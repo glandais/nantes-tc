@@ -1,0 +1,15 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: F-2012
+mode: bus
+category: Autre
+names:
+- ref: F
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#FBA61C'
+  termini:
+  - Commerce
+  - Nil-Thébaudières
+  notes: Dernier départ prolongé à Sautron le samedi.
+  sources:
+  - omnibus-anciennes

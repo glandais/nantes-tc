@@ -1,0 +1,15 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: 35-1978
+mode: bus
+category: Bus
+names:
+- ref: '35'
+  start: '1976-09-06'
+  end: '1978-09-03'
+  colour: '#34C6F4'
+  termini:
+  - La Carrée / Léo Lagrange / Trois Moulins
+  - '> Géraudière'
+  notes: Circule uniquement dans le sens vers Géraudière
+  sources:
+  - omnibus-anciennes

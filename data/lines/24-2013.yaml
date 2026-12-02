@@ -1,4 +1,4 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: 24-2013
 mode: bus
 category: Bus
@@ -13,7 +13,9 @@ names:
     partie par la ligne C5.
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+  start: '1985-09-02'
 successors:
 - C5

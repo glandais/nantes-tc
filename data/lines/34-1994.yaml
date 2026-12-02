@@ -1,0 +1,14 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: 34-1994
+mode: bus
+category: Bus
+names:
+- ref: '34'
+  start: '1976-09-06'
+  end: '1994-08-28'
+  colour: '#E60000'
+  termini:
+  - Commerce
+  - Géraudière
+  sources:
+  - omnibus-anciennes

@@ -1,4 +1,4 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: '80'
 mode: bus
 category: Bus
@@ -9,11 +9,13 @@ names:
   termini:
   - Fac de Droit
   - Chassay / Bellevue (Sainte-Luce)
-  notes: Remplacée par la ligne 80.
+  notes: Remplacée par la ligne 80. Le samedi, terminus à Haluchère au lieu de Fac de Droit
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+  start: '1980-09-01'
 - ref: '80'
   start: '2013-08-26'
   colour: '#FFF100'

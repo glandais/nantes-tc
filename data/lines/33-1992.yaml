@@ -1,0 +1,15 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: 33-1992
+mode: bus
+category: Bus
+names:
+- ref: '33'
+  start: '1991-08-26'
+  end: '1992-09-04'
+  colour: '#CC0099'
+  termini:
+  - Cirque
+  - Poste de Rezé
+  notes: Ne circule pas en service d'été
+  sources:
+  - omnibus-anciennes

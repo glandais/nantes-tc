@@ -1,0 +1,578 @@
+# Liste des lignes d'un service saisonnier, d'après une page archivée (voir `source`).
+source: tanexpress-ete2005
+start: '2005-07-05'
+end: '2005-08-25'
+dates_approx: true
+lines:
+- ref: '1'
+  termini:
+  - François Mitterrand
+  - Beaujoire
+  colour: '#00A650'
+  opened: null
+  notes: null
+  depot: Dalby
+- ref: '2'
+  termini:
+  - Trocardière
+  - Orvault Grand Val
+  colour: '#ED1C24'
+  opened: null
+  notes: null
+  depot: Trocardière
+- ref: '3'
+  termini:
+  - Hôtel Dieu
+  - Sillon de Bretagne
+  colour: '#007CC3'
+  opened: null
+  notes: null
+  depot: Dalby
+- ref: '11'
+  termini:
+  - Mendès-France Bellevue
+  - Jules Verne
+  colour: '#9E76B4'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: '12'
+  termini:
+  - Colinière
+  - Forum Orvault
+  colour: '#8DD8F8'
+  opened: null
+  notes: null
+  depot: Pré Gauchet
+- ref: '21'
+  termini:
+  - Perray
+  - Gare de Chantenay
+  colour: '#00C0F3'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: '22'
+  termini:
+  - Dervallières
+  - St Joseph de Porterie
+  colour: '#9E75B4'
+  opened: null
+  notes:
+  - Dervallières <> Gachet
+  depot: Saint Herblain
+- ref: '23'
+  termini:
+  - Mendès-France Bellevue
+  - Haluchère
+  colour: '#00C0F3'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: '24'
+  termini:
+  - Beaulieu
+  - Preux
+  colour: '#B19AC9'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Trentemoult
+- ref: '25'
+  termini:
+  - Ecole Centrale Sup de Co
+  - Gare de Chantenay
+  colour: '#FFF200'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: '26'
+  termini:
+  - Commerce
+  - Profondine
+  colour: '#5DA9DD'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: '27'
+  termini:
+  - Commerce
+  - Gripots
+  colour: '#F6AECD'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Trentemoult
+- ref: '28'
+  termini:
+  - Commerce
+  - Vertou
+  colour: '#5DA9DD'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: '29'
+  termini:
+  - Commerce
+  - Basse Goulaine
+  colour: '#F6AECD'
+  opened: null
+  notes:
+  - Pirmil <> Basse Goulaine par Portechaise
+  depot: Trentemoult
+- ref: '31'
+  termini:
+  - Trentemoult
+  - Gare SNCF Sud
+  colour: '#70BF44'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: '32'
+  termini:
+  - Commerce
+  - Bout des Landes
+  colour: '#CA3F4B'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: '36'
+  termini:
+  - Croix Jeannette
+  - Chalonges
+  colour: '#B19BCA'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Trentemoult
+- ref: '37'
+  termini:
+  - Croix Jeannette
+  - Classerie
+  colour: '#CF9C50'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Trentemoult
+- ref: '38'
+  termini:
+  - Trentemoult
+  - Robinière
+  colour: '#8DD8F8'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Trentemoult
+- ref: '39'
+  termini:
+  - Pirmil
+  - Basse Goulaine
+  colour: '#FAA619'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Trentemoult
+- ref: '42'
+  termini:
+  - Commerce
+  - Poste de Beautour
+  colour: '#BED730'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: '43'
+  termini:
+  - Pirmil
+  - Vertou
+  colour: '#B5DBAE'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: '45'
+  termini:
+  - Mendès-France Bellevue
+  - Egalité
+  colour: '#57C4C3'
+  opened: null
+  notes:
+  - Pas de service
+  depot: C.T.A
+- ref: '48'
+  termini:
+  - Souillarderie
+  - Vieux Doulon
+  colour: '#0072BC'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Pré Gauchet
+- ref: '51'
+  termini:
+  - Commerce
+  - Jonelière
+  colour: '#00A650'
+  opened: null
+  notes:
+  - Jonelière <> Eraudière par Michelet
+  depot: Trentemoult
+- ref: '52'
+  termini:
+  - Haluchère
+  - Beaulieu
+  colour: '#CF9C50'
+  opened: null
+  notes:
+  - Commerce <> Beaulieu
+  depot: Trentemoult
+- ref: '54'
+  termini:
+  - Commerce
+  - Marcel Paul
+  colour: '#BED730'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: '56'
+  termini:
+  - Hermeland
+  - Malakoff
+  colour: '#FAA619'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: '58'
+  termini:
+  - Boulevard de Doulon
+  - Vincent Gâche
+  colour: '#F36F52'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Trentemoult
+- ref: '59'
+  termini:
+  - Mendès-France Bellevue
+  - Beauséjour
+  colour: '#F6AECD'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Saint Herblain
+- ref: '70'
+  termini:
+  - Boulevard de Doulon
+  - Gare de Chantenay
+  colour: '#FFF200'
+  opened: null
+  notes: null
+  depot: Pré Gauchet
+- ref: '71'
+  termini:
+  - Souillarderie
+  - Beaujoire
+  colour: '#00C0F3'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Cariane Atlantique
+- ref: '72'
+  termini:
+  - Le Cardo
+  - Gachêt
+  colour: '#F6AECD'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Pré Gauchet
+- ref: '73'
+  termini:
+  - Le Cardo
+  - Mairie de St Herblain
+  colour: '#FFF200'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Saint Herblain
+- ref: '74'
+  termini:
+  - Neustrie
+  - Mendès-France Bellevue
+  colour: '#A6CE38'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Quérard
+- ref: '77'
+  termini:
+  - Haluchère
+  - Seilleraye
+  colour: '#8DD8F8'
+  opened: null
+  notes: null
+  depot: Cariane Atlantique
+- ref: '78'
+  termini:
+  - Haluchère
+  - Thouaré Gare
+  colour: '#8DD8F8'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Cariane Atlantique
+- ref: '79'
+  termini:
+  - Orvault-Morlière
+  - Les Anges
+  colour: '#F6AECD'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Saint Herblain
+- ref: '80'
+  termini:
+  - Beauséjour
+  - Launay
+  colour: '#D09C3D'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Saint Herblain
+- ref: '81'
+  termini:
+  - Gare Maritime
+  - Mendès-France Bellevue
+  colour: '#5F905F'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: '82'
+  termini:
+  - Toutes Aides
+  - Le Halleray
+  colour: '#E3B477'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Cariane Atlantique
+- ref: '83'
+  termini:
+  - Haluchère
+  - Ste Luce Chassay / Bellevue
+  colour: '#70BF44'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Pré Gauchet
+- ref: '84'
+  termini:
+  - Hermeland
+  - Sinière
+  colour: '#CADB2A'
+  opened: null
+  notes:
+  - Pas de service
+  depot: C.T.A
+- ref: '85'
+  termini:
+  - Haluchère
+  - Bois St Lys
+  colour: '#F6AECD'
+  opened: null
+  notes:
+  - Haluchère <> Bois St Lys par Mainguais / Housseau
+  depot: Pré Gauchet Cariane Atlantique
+- ref: '86'
+  termini:
+  - Bout des Pavés
+  - L'Aulnay
+  colour: '#CE8A3C'
+  opened: null
+  notes: null
+  depot: Brodu
+- ref: '87'
+  termini:
+  - Beauséjour
+  - Launay / Les Anges
+  colour: '#70BF44'
+  opened: null
+  notes:
+  - Beauséjour <> Orvault
+  depot: Saint Herblain
+- ref: '88'
+  termini:
+  - Pirmil
+  - Lycée Bouaye / Brains / St Léger les vignes / ZAC des Côteaux
+  colour: '#FAA619'
+  opened: null
+  notes:
+  - Pirmil <> Lycée Bouaye
+  depot: C.T.A
+- ref: '90'
+  termini:
+  - Beauséjour
+  - Sautron
+  colour: '#D09C3D'
+  opened: null
+  notes:
+  - Beauséjour <> Sautron par Mairie Orvault
+  depot: Saint Herblain
+- ref: '91'
+  termini:
+  - Mendès-France Bellevue
+  - Couëron Bougon / Bac
+  colour: '#02B14C'
+  opened: null
+  notes: null
+  depot: C.T.A
+- ref: '92'
+  termini:
+  - Toutes Aides
+  - Thouaré
+  colour: '#BED730'
+  opened: null
+  notes:
+  - Toutes Aides <> Thouaré par Bellevue
+  depot: Pré Gauchet Cariane Atlantique
+- ref: '93'
+  termini:
+  - François Mitterrand
+  - CHU Nord
+  colour: '#57C5C4'
+  opened: null
+  notes: null
+  depot: C.T.A
+- ref: '94'
+  termini:
+  - Pirmil
+  - Les Sorinières
+  colour: '#FAA619'
+  opened: null
+  notes:
+  - Pirmil <> Sorinières par Blordière
+  depot: Chantreau
+- ref: '95'
+  termini:
+  - Haluchère
+  - Souchais
+  colour: '#CADB2A'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Cariane Atlantique
+- ref: '96'
+  termini:
+  - Beauséjour
+  - Coutancière
+  colour: '#FAA619'
+  opened: null
+  notes:
+  - Pas de service
+  depot: Brodu
+- ref: '97'
+  termini:
+  - 8 Mai
+  - Vertou
+  colour: '#B19BCA'
+  opened: null
+  notes: null
+  depot: Cariane Atlantique
+- ref: '98'
+  termini:
+  - Pirmil
+  - St Aignan de Grand Lieu
+  colour: '#FAA619'
+  opened: null
+  notes: null
+  depot: C.T.A
+- ref: '99'
+  termini:
+  - Pirmil
+  - Le Pellerin
+  colour: '#FAA619'
+  opened: null
+  notes:
+  - Pirmil <> Le Pellerin par Le Corbusier
+  depot: Brounais
+- ref: A
+  termini:
+  - Commerce
+  - Ste Luce par Malakoff
+  colour: '#F6AECD'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: C
+  termini:
+  - Commerce
+  - St Joseph de Porterie par Atlanpôle
+  colour: '#8DD8F8'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: D
+  termini:
+  - Commerce
+  - Gesvrine par Bout des Pavés
+  colour: '#CF9C50'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: F
+  termini:
+  - Commerce
+  - Nil -Thébaudières par Châtaigniers
+  colour: '#FAA619'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: H
+  termini:
+  - Commerce
+  - Mairie de St Herblain par Jean Macé
+  colour: '#BA6731'
+  opened: null
+  notes: null
+  depot: Saint Herblain
+- ref: K
+  termini:
+  - Commerce
+  - Mairie de Rezé par Blordière
+  colour: '#BED730'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: L
+  termini:
+  - Commerce
+  - Saint Sébastien par Sèvres
+  colour: '#9E76B4'
+  opened: null
+  notes: null
+  depot: Trentemoult
+- ref: J
+  termini:
+  - Commerce
+  - Mairie de Couëron
+  colour: '#0072BC'
+  opened: null
+  notes:
+  - '-'
+  depot: '?'
+- ref: P
+  termini:
+  - Commerce
+  - Le Pellerin
+  colour: '#0072BC'
+  opened: null
+  notes:
+  - '-'
+  depot: '?'
+- ref: S
+  termini:
+  - Commerce
+  - Mairie des Sorinières
+  colour: '#0072BC'
+  opened: null
+  notes:
+  - '-'
+  depot: '?'

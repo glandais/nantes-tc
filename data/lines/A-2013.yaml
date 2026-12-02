@@ -1,0 +1,14 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: A-2013
+mode: bus
+category: Autre
+names:
+- ref: A
+  start: '1978-09-04'
+  end: '2013-08-25'
+  colour: '#C9D200'
+  termini:
+  - Souillarderie
+  - Thouaré sur Loire
+  sources:
+  - omnibus-anciennes

@@ -1,0 +1,646 @@
+# Liste des lignes d'un service saisonnier, d'après une page archivée (voir `source`).
+source: tanexpress-ete2011
+start: '2011-07-05'
+end: '2011-08-25'
+dates_approx: true
+lines:
+- ref: '1'
+  termini:
+  - Beaujoire Jamet / François Mitterrand
+  colour: '#00A54F'
+  opened: '1985-01-07'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Pas de desserte de Jamet les samedi, dimanche et jours fériés.
+  - Bus Relais Tram entre Gare SNCF et Beaujoire (dépôt du Bêle)
+  - Tramway entre Manufacture et Jamet / F. Mitterrand (dépôt Trocardière et St Herblain)
+  section: Les lignes de jour
+- ref: '2'
+  termini:
+  - Gare de Pont Rousseau Orvault Grand Val
+  colour: '#ED1C23'
+  opened: '1992-09-07'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de la Trocardière.
+  - Bus Relais Tram entre René Cassin et Orvault Grand Val du 22/07 au 21/08.
+  section: Les lignes de jour
+- ref: '3'
+  termini:
+  - Neustrie Marcel Paul
+  colour: '#007CC3'
+  opened: '2000-08-28'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '4'
+  termini:
+  - Foch-Cathédrale Porte de Vertou
+  colour: '#FECB09'
+  opened: '2006-11-06'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '11'
+  termini:
+  - Tertre Jules Verne
+  colour: '#A984BA'
+  opened: '1958-01-26'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '12'
+  termini:
+  - Beauséjour Colinière / Jules Verne
+  colour: '#A5D9F2'
+  opened: '1985-04-15'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'En jour bleu : prolongement vers Jules Verne non-desservi.'
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '21'
+  termini:
+  - Perray Gare de Chantenay
+  colour: '#3ABFEE'
+  opened: '1958-01-26'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  section: Les lignes de jour
+- ref: '23'
+  termini:
+  - Mendès-France Bellevue Haluchère
+  colour: '#3ABFEE'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  section: Les lignes de jour
+- ref: '24'
+  termini:
+  - Commerce Pirmil
+  colour: '#B19AC9'
+  opened: '1985-09-09'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '25'
+  termini:
+  - Ecole Centrale - Audencia
+  - Gare de Chantenay
+  colour: '#FCEA37'
+  opened: '1977-03-07'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '27'
+  termini:
+  - Pirmil
+  - Basse Goulaine
+  colour: '#8DD8F8'
+  opened: '1991-08-26'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par la société Kéolis Atlantique.
+  section: Les lignes de jour
+- ref: '28'
+  termini:
+  - Pirmil
+  - Vertou
+  colour: '#8DD8F8'
+  opened: '1980-09-01'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '29'
+  termini:
+  - Pirmil
+  - Basse Goulaine
+  colour: '#F4B7CC'
+  opened: '1981-09-07'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '30'
+  termini:
+  - Trentemoult
+  - Joliverie / Savarières
+  colour: '#FCEA37'
+  opened: '2006-11-06'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '32'
+  termini:
+  - Commerce
+  - Bout des Landes
+  colour: '#F5904A'
+  opened: '1976-09-06'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '33'
+  termini:
+  - Espace Diderot
+  - Robinière
+  colour: '#F6ADCD'
+  opened: '2005-08-29'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par la société Quérard.
+  section: Les lignes de jour
+- ref: '36'
+  termini:
+  - Neustrie
+  - Greneraie
+  colour: '#78CBCC'
+  opened: '1976-09-06'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '37'
+  termini:
+  - Croix Jeannette
+  - Neustrie
+  colour: '#00AB5C'
+  opened: '1986-09-01'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '39'
+  termini:
+  - Pirmil
+  - Chalonges
+  colour: '#F4B7CC'
+  opened: '2007-08-27'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'En jour bleu : terminus à Profondine au lieu de Chalonges.'
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '42'
+  termini:
+  - Commerce
+  - Vertou
+  colour: '#D5DD42'
+  opened: '1977-09-05'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '47'
+  termini:
+  - Vertou
+  - Pégers / Grande Noëlle
+  colour: '#B19AC9'
+  opened: '2004-08-23'
+  notes:
+  - Pas de service
+  section: Les lignes de jour
+- ref: '51'
+  termini:
+  - Commerce
+  - Jonelière
+  colour: '#00A54F'
+  opened: '1986-09-01'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '52'
+  termini:
+  - Beaujoire
+  - Hôtel de Région
+  colour: '#DBA963'
+  opened: '1958-01-26'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'En jour bleu : Beaujoire <> Jonelière par Michelet.'
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult (Bêle les samedi et dimanche).
+  section: Les lignes de jour
+- ref: '54'
+  termini:
+  - Commerce
+  - Marcel Paul
+  colour: '#D5DD42'
+  opened: '1989-08-28'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '56'
+  termini:
+  - Hermeland
+  - Malakoff
+  colour: '#FBB243'
+  opened: '1976-05-03'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '58'
+  termini:
+  - Boulevard de Doulon
+  - Prairie au Duc / Hangar à Bananes
+  colour: '#F5904A'
+  opened: '1986-01-06'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Desserte des arrêts Antilles et Hangar à Bananes à partir de 12h.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '59'
+  termini:
+  - Mendès-France Bellevue
+  - Le Cardo
+  colour: '#F4B7CC'
+  opened: '2000-08-28'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Du 18 juillet au 21 août, ligne prolongée de Le Cardo à René Cassin.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '70'
+  termini:
+  - Boulevard de Doulon
+  - Gare de Chantenay
+  colour: '#FCEA37'
+  opened: '1978-03-06'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  section: Les lignes de jour
+- ref: '71'
+  termini:
+  - Souillarderie
+  - Beaujoire
+  colour: '#9E75B4'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au vendredi.
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  section: Les lignes de jour
+- ref: '72'
+  termini:
+  - Facultés
+  - Gachet
+  colour: '#F4B7CC'
+  opened: '1982-08-30'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  section: Les lignes de jour
+- ref: '73'
+  termini:
+  - Mairie de Saint Herblain
+  - Rivière
+  colour: '#FCEA37'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '74'
+  termini:
+  - Mendès-France Bellevue
+  - Neustrie
+  colour: '#A6CE38'
+  opened: '1991-08-26'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par la société Quérard.
+  section: Les lignes de jour
+- ref: '75'
+  termini:
+  - Toutes Aides
+  - Sainte Luce / Bournière
+  colour: '#FBB243'
+  opened: '1994-08-29'
+  notes:
+  - Pas de service
+  section: Les lignes de jour
+- ref: '76'
+  termini:
+  - Beaujoire
+  - Gachet / Charbonneau
+  colour: '#E4B376'
+  opened: '1995-08-28'
+  notes:
+  - Pas de service
+  section: Les lignes de jour
+- ref: '78'
+  termini:
+  - Haluchère
+  - Thouaré Gare
+  colour: '#8DD8F8'
+  opened: '1995-08-28'
+  notes:
+  - Fonctionne du lundi au vendredi.
+  - Ligne exploitée par la société Kéolis Atlantique.
+  section: Les lignes de jour
+- ref: '79'
+  termini:
+  - Beauséjour
+  - Les Anges
+  colour: '#F4B7CC'
+  opened: '2000-08-28'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par la société Brodu.
+  section: Les lignes de jour
+- ref: '80'
+  termini:
+  - Beauséjour
+  - Le Cardo
+  colour: '#F5904A'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'Le dimanche : Après Rabine, reprise de la ligne 90 de Armoricaine à Sautron.'
+  - Du 18 juillet au 21 août, ligne prolongée de Le Cardo à René Cassin.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '81'
+  termini:
+  - Gare Maritime
+  - Mendès-France Bellevue
+  colour: '#78CBCC'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par la société CTA.
+  section: Les lignes de jour
+- ref: '82'
+  termini:
+  - Toutes Aides
+  - Le Halleray
+  colour: '#E4B376'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  - Ligne groupée avec la ligne 92 en jours jaune et vert.
+  section: Les lignes de jour
+- ref: '83'
+  termini:
+  - Haluchère
+  - Sainte Luce Chassay / Bellevue
+  colour: '#8EC85D'
+  opened: '1980-09-01'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  section: Les lignes de jour
+- ref: '84'
+  termini:
+  - Hermeland
+  - Sinière
+  colour: '#DFE03E'
+  opened: '1984-08-29'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par la société CTA.
+  section: Les lignes de jour
+- ref: '85'
+  termini:
+  - Haluchère
+  - Bois Saint Lys
+  colour: '#F4B7CC'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'En jour bleu : passage par Housseau entre Mainguais et Carquefou-Centre.'
+  - Ligne exploitée par le dépôt SEMITAN du Bêle (société Kéolis Atlantique en jour bleu).
+  section: Les lignes de jour
+- ref: '86'
+  termini:
+  - Bout des Pavés
+  - Coutancière / Perrières
+  colour: '#3ABFEE'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par la société Brodu.
+  section: Les lignes de jour
+- ref: '88'
+  termini:
+  - Neustrie
+  - Lycée Bouaye / Brains / Saint Léger les vignes / Zac des Côteaux
+  colour: '#F9A51B'
+  opened: '1997-08-25'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Desserte de Zac des Côteaux uniquement du lundi au vendredi.
+  - Ligne exploitée par la société CTA.
+  section: Les lignes de jour
+- ref: '90'
+  termini:
+  - Orvault-Morlière
+  - Sautron
+  colour: '#DCA951'
+  opened: '1979-04-17'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '91'
+  termini:
+  - Mendès-France Bellevue
+  - Couëron Bougon / Couëron Bac
+  colour: '#4AB863'
+  opened: '1979-09-03'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par la société CTA.
+  section: Les lignes de jour
+- ref: '92'
+  termini:
+  - Toutes Aides
+  - Thouaré
+  colour: '#BED62F'
+  opened: '1979-09-03'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  section: Les lignes de jour
+- ref: '93'
+  termini:
+  - Hauts de Couëron / Bobby Sands
+  - Hôpital Laënnec
+  colour: '#78CBCC'
+  opened: '1980-09-01'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Desserte des Hauts de Couëron en HP (matin et soir) du lundi au vendredi.
+  - Ligne exploitée par la société CTA.
+  section: Les lignes de jour
+- ref: '94'
+  termini:
+  - Greneraie
+  - Sorinières
+  colour: '#71BF43'
+  opened: '1979-09-03'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par la société Chantreau.
+  section: Les lignes de jour
+- ref: '95'
+  termini:
+  - Haluchère
+  - Souchais
+  colour: '#DFE03E'
+  opened: '1979-09-03'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Desserte des arrêts Primagaz et Cadranière à certaines heures du lundi au vendredi.
+  - Ligne exploitée par la société Kéolis Atlantique.
+  section: Les lignes de jour
+- ref: '96'
+  termini:
+  - Beauséjour
+  - L'Aulnay
+  colour: '#F9A51B'
+  opened: '1979-09-03'
+  notes:
+  - Fonctionne du lundi au samedi.
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes de jour
+- ref: '97'
+  termini:
+  - Trentemoult
+  - Vertou
+  colour: '#B19AC9'
+  opened: '1980-09-01'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes de jour
+- ref: '98'
+  termini:
+  - Greneraie
+  - Saint Aignan de Grand Lieu
+  colour: '#F9A51B'
+  opened: '1981-09-07'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par la société CTA.
+  section: Les lignes de jour
+- ref: '99'
+  termini:
+  - Neustrie
+  - Le Pellerin Bac
+  colour: '#F9A51B'
+  opened: '1981-09-07'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - Ligne exploitée par la société CTA.
+  section: Les lignes de jour
+- ref: A
+  termini:
+  - Commerce
+  - Sainte Luce par Malakoff
+  colour: '#F6ADCD'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'Le samedi : dernier départ prolongé de Saint Luce à Thouaré-Centre.'
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  section: Les lignes fluviales et autres services
+- ref: B
+  termini:
+  - Commerce
+  - Hôtel de Région
+  colour: '#D26663'
+  opened: '2007-06-01'
+  notes:
+  - Cicruit de l'île de Nantes. Fonctionne du lundi au dimanche.
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes fluviales et autres services
+- ref: C
+  termini:
+  - Commerce
+  - Atlanpôle
+  colour: '#8DD8F8'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'Le samedi : dernier départ prolongé de Atlanpôle à Carquefou-Centre.'
+  - Ligne exploitée par le dépôt SEMITAN du Bêle.
+  section: Les lignes fluviales et autres services
+- ref: D
+  termini:
+  - Commerce
+  - Gesvrine par Bout des Pavés
+  colour: '#CF9C50'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'Le samedi : dernier départ prolongé de Gesvrine à Chapelle-sur-Erdre.'
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes fluviales et autres services
+- ref: F
+  termini:
+  - Commerce
+  - Nil-Thébaudières par Châtaigniers
+  colour: '#F9A51B'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'Le samedi : dernier départ prolongé de Nil à Place Centrale (Sautron) via Petit Chantilly et Mairie Orvault.'
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes fluviales et autres services
+- ref: H
+  termini:
+  - Commerce
+  - Mairie de St Herblain par Jean Macé
+  colour: '#16C0F3'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'Le samedi : dernier départ prolongé de Mairie de Saint Herblain à Mairie de Couëron.'
+  - Ligne exploitée par le dépôt SEMITAN de Saint Herblain.
+  section: Les lignes fluviales et autres services
+- ref: K
+  termini:
+  - Pirmil
+  - Mairie de Rezé par La Carrée
+  colour: '#BED62F'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'Le samedi : dernier départ prolongé de Seil à Le Pellerin.'
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes fluviales et autres services
+- ref: L
+  termini:
+  - Pirmil
+  - Gare de Vertou Nord par Saint Sébastien
+  colour: '#B19AC9'
+  opened: '1978-09-04'
+  notes:
+  - Fonctionne du lundi au dimanche.
+  - 'Le samedi : passage par Basse Goulaine après Savarières au dernier départ.'
+  - Ligne exploitée par le dépôt SEMITAN de Trentemoult.
+  section: Les lignes fluviales et autres services
+- ref: S
+  termini:
+  - Commerce
+  - Mairie des Sorinières
+  colour: '#0072BC'
+  opened: '1997-08-25'
+  notes:
+  - Fonctionne le dimanche (départ de Commerce à 2h30).
+  - Service assuré soit par un taxi, soit par un bus en fonction des besoins.
+  section: Les lignes fluviales et autres services

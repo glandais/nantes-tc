@@ -1,0 +1,15 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: H-2012
+mode: bus
+category: Autre
+names:
+- ref: H
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#16C0F3'
+  termini:
+  - Commerce
+  - Mairie de Saint Herblain
+  notes: Dernier départ prolongé à Mairie de Couëron le samedi.
+  sources:
+  - omnibus-anciennes

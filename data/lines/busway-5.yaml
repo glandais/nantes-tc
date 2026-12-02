@@ -1,4 +1,4 @@
-# Fusion manuelle : Chronobus C5 (généré depuis Wikipédia) devenu Busway 5 le 27 février 2020.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: busway-5
 mode: busway
 category: Busway
@@ -13,11 +13,13 @@ names:
   - Hangar à bananes
   sources:
   - wp-chronobus
+  - omnibus-anciennes
   - https://actu.fr/pays-de-la-loire/nantes_44109/nantes-entre-gare-le-hangar-bananes-ligne-c5-devient-une-ligne-busway-ce-jeudi_31687270.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
   - https://web.archive.org/web/20200928174550/http://omnibus-nantes.fr/reseau_tan/lignes/h20192020/index.php
   - https://participation.bordeaux-metropole.fr/sites/default/files/saint-aubin_de_medoc/voyages_etudes_nimes_2016_bhns_nantes.pdf
   - https://semitan.tan.fr/la-rentree-2019-2020
+  notes: Après 22h30, prolongement de Gare Sud à Commerce
 - ref: '5'
   start: '2020-02-27'
   end: '2022-10-09'

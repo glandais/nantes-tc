@@ -1,0 +1,14 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: G-1992
+mode: bus
+category: Autre
+names:
+- ref: G
+  start: '1978-09-04'
+  end: '1992-09-06'
+  colour: '#CA036A'
+  termini:
+  - Commerce
+  - Mairie de Saint Herblain
+  sources:
+  - omnibus-anciennes

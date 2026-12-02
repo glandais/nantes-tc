@@ -1,0 +1,14 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: B-2013
+mode: bus
+category: Autre
+names:
+- ref: B
+  start: '2007-06-01'
+  end: '2013-08-25'
+  colour: '#8DD8F8'
+  termini:
+  - Commerce
+  - Hangar à Bananes
+  sources:
+  - omnibus-anciennes

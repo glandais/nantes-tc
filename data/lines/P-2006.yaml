@@ -1,0 +1,14 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: P-2006
+mode: bus
+category: Autre
+names:
+- ref: P
+  start: '1997-08-25'
+  end: '2006-11-04'
+  colour: '#A778AE'
+  termini:
+  - Commerce > Le Pellerin
+  notes: Service assuré par un taxi ou un bus en fonction de la demande. Circule uniquement le samedi.
+  sources:
+  - omnibus-anciennes

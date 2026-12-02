@@ -1,4 +1,4 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: 39-2006
 mode: bus
 category: Bus
@@ -10,12 +10,15 @@ names:
   - Pirmil
   - La Herdrie
   notes: Remplacée par les lignes 27 et 28 (de Martellière à Mermoz), 28 (de Mermoz à Vertonne) et 27 (de Gare de
-    Vertou Nord à La Herdrie) lors du lancement de la ligne 4.
+    Vertou Nord à La Herdrie) lors du lancement de la ligne 4. En service d'été, reprend l'itinéraire de la ligne
+    29 de La Plée à Basse Goulaine.
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070102235456/http://tanexpress.free.fr/dossiers/rentrees2006/06_11_2006.html
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+  start: '1989-08-28'
 successors:
 - '27'
 - '28'

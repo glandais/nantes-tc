@@ -1,4 +1,4 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: 55-2004
 mode: bus
 category: Bus
@@ -12,8 +12,10 @@ names:
   notes: Remplacée par les lignes 54 (devenue ligne C8) (qu'elle suivait en majorité) et 80 (actuelle ligne 89).
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+  start: '1976-05-03'
 successors:
 - C8
 - '89'

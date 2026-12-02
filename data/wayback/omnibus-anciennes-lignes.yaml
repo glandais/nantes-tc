@@ -1,0 +1,576 @@
+# Tableau des anciennes lignes régulières d'Omnibus Nantes (page archivée, voir `source`).
+source: omnibus-anciennes
+lines:
+- ref: C5
+  termini:
+  - Gare Sud
+  - Hangar à Bananes
+  operator: SEMITAN / Trentemoult
+  start: '2013-08-26'
+  end: '2020-02-26'
+  colour: '#A1DAF8'
+  notes: Après 22h30, prolongement de Gare Sud à Commerce
+- ref: '20'
+  termini:
+  - Gare de Chantenay
+  - Ecole Centrale Audencia
+  operator: SEMITAN / Saint Herblain
+  start: '2015-08-24'
+  end: '2018-08-26'
+  colour: '#FFED00'
+  notes: null
+- ref: '21'
+  termini:
+  - Gare de Chantenay
+  - Perray
+  operator: SEMITAN / Le Bêle
+  start: '1958-01-26'
+  end: '2012-09-30'
+  colour: '#0BBBEF'
+  notes: null
+- ref: '22'
+  termini:
+  - Hermeland
+  - Saint Joseph de Porterie
+  operator: SEMITAN / Le Bêle
+  start: '1958-07-06'
+  end: '2013-08-25'
+  colour: '#B19AC9'
+  notes: null
+- ref: '24'
+  termini:
+  - Pirmil
+  - Commerce
+  operator: SEMITAN / Trentemoult
+  start: '1985-09-02'
+  end: '2013-08-25'
+  colour: '#B19AC9'
+  notes: null
+- ref: '25'
+  termini:
+  - Gare de Chantenay
+  - Ecole Centrale - Audencia
+  operator: SEMITAN / Saint Herblain
+  start: '1977-03-07'
+  end: '2015-08-23'
+  colour: '#FFED00'
+  notes: null
+- ref: '26'
+  termini:
+  - Commerce
+  - Profondine
+  operator: SEMITAN / Trentemoult
+  start: '1977-03-07'
+  end: '2006-11-05'
+  colour: '#0077BB'
+  notes: null
+- ref: '29'
+  termini:
+  - Pirmil
+  - La Herdrie
+  operator: SEMITAN / Trentemoult
+  start: '1981-09-07'
+  end: '2018-08-26'
+  colour: '#F5B5D3'
+  notes: Le dimanche, limitée à Basse Goulaine
+- ref: '31'
+  termini:
+  - Trentemoult
+  - Gare SNCF Sud
+  operator: SEMITAN / Trentemoult
+  start: '1976-09-06'
+  end: '2006-11-05'
+  colour: '#71BF44'
+  notes: null
+- ref: '32'
+  termini:
+  - Commerce
+  - Bout des Landes
+  operator: SEMITAN / Trentemoult
+  start: '1976-09-06'
+  end: '2012-09-30'
+  colour: '#EE7402'
+  notes: null
+- ref: '33'
+  termini:
+  - Cirque
+  - Poste de Rezé
+  operator: SEMITAN / Trentemoult
+  start: '1991-08-26'
+  end: '1992-09-04'
+  colour: '#CC0099'
+  notes: Ne circule pas en service d'été
+- ref: '34'
+  termini:
+  - Commerce
+  - Géraudière
+  operator: SEMITAN / Trentemoult
+  start: '1976-09-06'
+  end: '1994-08-28'
+  colour: '#E60000'
+  notes: null
+- ref: '35'
+  termini:
+  - La Carrée / Léo Lagrange / Trois Moulins
+  - '> Géraudière'
+  operator: S.T.A.N. / Les Rochettes
+  start: '1976-09-06'
+  end: '1978-09-03'
+  colour: '#34C6F4'
+  notes: Circule uniquement dans le sens vers Géraudière
+- ref: '37'
+  termini:
+  - Croix Jeannette
+  - Neustrie
+  operator: SEMITAN / Trentemoult
+  start: '1986-09-01'
+  end: '2013-08-25'
+  colour: '#20B14A'
+  notes: null
+- ref: '38'
+  termini:
+  - Trentemoult
+  - Robinière / L'Aufrère
+  operator: SEMITAN / Trentemoult
+  start: '1977-09-05'
+  end: '2006-11-05'
+  colour: '#99D9E8'
+  notes: null
+- ref: '39'
+  termini:
+  - Pirmil
+  - La Herdrie
+  operator: SEMITAN / Trentemoult
+  start: '1989-08-28'
+  end: '2006-11-04'
+  colour: '#FAA619'
+  notes: En service d'été, reprend l'itinéraire de la ligne 29 de La Plée à Basse Goulaine.
+- ref: '39'
+  termini:
+  - Pirmil
+  - Chalonges
+  operator: SEMITAN / Trentemoult
+  start: '2007-08-27'
+  end: '2018-08-26'
+  colour: '#F5B5D3'
+  notes: null
+- ref: '40'
+  termini:
+  - Sèvres / Chapeau Verni
+  - Sillon de Bretagne / Cholière / Petit Chantilly
+  operator: S.T.A.N. / Les Rochettes
+  start: 1968-03
+  end: '1977-03-06'
+  colour: '#FF655B'
+  notes: null
+- ref: '40'
+  termini:
+  - Sillon de Bretagne
+  - Cholière
+  operator: SEMITAN / Saint Herblain
+  start: '1983-09-05'
+  end: '2004-04-04'
+  colour: '#EE1C23'
+  notes: null
+- ref: '41'
+  termini:
+  - Commerce
+  - Cholière
+  operator: SEMITAN / Saint Herblain
+  start: '1977-03-14'
+  end: '2000-08-27'
+  colour: '#E60101'
+  notes: null
+- ref: '43'
+  termini:
+  - Pirmil
+  - Vertou
+  operator: SEMITAN / Trentemoult
+  start: '1983-09-05'
+  end: '2006-11-05'
+  colour: '#B5DBAE'
+  notes: null
+- ref: '45'
+  termini:
+  - Mendès France Bellevue
+  - Mellinet
+  operator: CTA / Nantes
+  start: '2004-08-23'
+  end: '2009-08-22'
+  colour: '#5AC5C4'
+  notes: null
+- ref: '48'
+  termini:
+  - Souillarderie
+  - Vieux Doulon
+  operator: SEMITAN / Le Bêle
+  start: '2004-08-23'
+  end: '2009-08-22'
+  colour: '#0077BB'
+  notes: null
+- ref: '48'
+  termini:
+  - Neustrie
+  - Nantes-Atlantique / Bélouga
+  operator: FAST QUÉRARD / Bouguenais
+  start: '2016-09-01'
+  end: '2021-08-29'
+  colour: '#009640'
+  notes: null
+- ref: '51'
+  termini:
+  - Commerce
+  - Jonelière
+  operator: SEMITAN / Trentemoult
+  start: '1986-09-01'
+  end: '2013-08-25'
+  colour: '#20B14A'
+  notes: Le dimanche, itinéraire Eraudière <> Jonelière
+- ref: '52'
+  termini:
+  - Hôtel de Région
+  - Haluchère
+  operator: SEMITAN / Trentemoult
+  start: '1958-01-26'
+  end: '2013-08-25'
+  colour: '#CF9C51'
+  notes: Le dimanche, itinéraire Haluchère <> Jonelière
+- ref: '53'
+  termini:
+  - Commerce
+  - Fresche Blanc
+  operator: SEMITAN / Trentemoult
+  start: '1987-08-31'
+  end: '1993-07-05'
+  colour: '#E60000'
+  notes: null
+- ref: '55'
+  termini:
+  - Commerce
+  - Thébaudières
+  operator: SEMITAN / Saint Herblain
+  start: '1976-05-03'
+  end: '2004-08-23'
+  colour: '#BED730'
+  notes: null
+- ref: '56'
+  termini:
+  - Hermeland
+  - Malakoff
+  operator: SEMITAN / Saint Herblain
+  start: '1976-05-03'
+  end: '2012-09-30'
+  colour: '#F7A800'
+  notes: null
+- ref: '57'
+  termini:
+  - Commerce
+  - Palais de Justice
+  operator: SEMITAN / Trentemoult
+  start: '2000-06-13'
+  end: '2001-11-02'
+  colour: '#FC4D31'
+  notes: null
+- ref: '58'
+  termini:
+  - Boulevard de Doulon
+  - Prairie au Duc / Hangar à Bananes
+  operator: SEMITAN / Trentemoult
+  start: '1986-01-06'
+  end: '2013-08-24'
+  colour: '#EE7402'
+  notes: null
+- ref: '61'
+  termini:
+  - Chocolaterie
+  - Colinière
+  operator: Transports et Tourisme de l'Ouest
+  start: 1979-01
+  end: '1985-03-28'
+  colour: '#00CC33'
+  notes: null
+- ref: '62'
+  termini:
+  - Thébaudières
+  - Beaulieu
+  operator: SEMITAN / Trentemoult
+  start: '1970-01-02'
+  end: '1989-08-27'
+  colour: '#34C6F4'
+  notes: null
+- ref: '68'
+  termini:
+  - Saint Aignan de Grand Lieu
+  - Brains
+  operator: FAST QUÉRARD / Bouguenais
+  start: '2013-08-26'
+  end: '2021-08-27'
+  colour: '#2581C4'
+  notes: null
+- ref: '70'
+  termini:
+  - Gare de Chantenay
+  - Boulevard de Doulon
+  operator: SEMITAN / Le Bêle
+  start: '1978-03-06'
+  end: '2015-08-23'
+  colour: '#FFED00'
+  notes: null
+- ref: '71'
+  termini:
+  - Souillarderie
+  - Beaujoire
+  operator: SEMITAN / Le Bêle
+  start: '1978-09-04'
+  end: '2013-08-23'
+  colour: '#A877B2'
+  notes: null
+- ref: '72'
+  termini:
+  - Facultés
+  - Gachet
+  operator: SEMITAN / Le Bêle
+  start: '1982-08-30'
+  end: '2013-08-24'
+  colour: '#F5B5D3'
+  notes: null
+- ref: '73'
+  termini:
+  - Basse Indre
+  - Rivière
+  operator: SEMITAN / Saint Herblain
+  start: '1978-09-04'
+  end: '2015-08-23'
+  colour: '#FFED00'
+  notes: null
+- ref: '74'
+  termini:
+  - Neustrie
+  - Mendès France Bellevue
+  operator: FAST QUÉRARD / Bouguenais
+  start: '1991-08-26'
+  end: '2015-08-23'
+  colour: '#A7CE39'
+  notes: null
+- ref: '76'
+  termini:
+  - Beaujoire
+  - Gachet / Charbonneau
+  operator: SEMITAN / Le Bêle
+  start: '1995-08-28'
+  end: '2013-08-23'
+  colour: '#E8BA74'
+  notes: null
+- ref: '77'
+  termini:
+  - Haluchère
+  - Maubreuil / Seilleraye
+  operator: KEOLIS ATLANTIQUE / Nantes
+  start: '1997-08-25'
+  end: '2009-08-23'
+  colour: '#8DD8F8'
+  notes: null
+- ref: '78'
+  termini:
+  - Haluchère - Batignolles
+  - Gare de Thouaré sur Loire
+  operator: KEOLIS ATLANTIQUE / Nantes
+  start: '1995-08-28'
+  end: '2013-08-23'
+  colour: '#A1DAF8'
+  notes: null
+- ref: '82'
+  termini:
+  - Toutes Aides
+  - Le Halleray
+  operator: SEMITAN / Le Bêle
+  start: '1978-09-04'
+  end: '2013-08-24'
+  colour: '#E8BA74'
+  notes: null
+- ref: '83'
+  termini:
+  - Fac de Droit
+  - Chassay / Bellevue
+  operator: SEMITAN / Le Bêle
+  start: '1980-09-01'
+  end: '2013-08-24'
+  colour: '#7AB51D'
+  notes: Le samedi, terminus à Haluchère au lieu de Fac de Droit
+- ref: '84'
+  termini:
+  - Hermeland
+  - Sinière
+  operator: CTA / Couëron
+  start: '1983-09-05'
+  end: '2015-08-23'
+  colour: '#D4D600'
+  notes: null
+- ref: '87'
+  termini:
+  - Beauséjour
+  - Launay / Les Anges
+  operator: SEMITAN / Saint Herblain
+  start: '1989-08-28'
+  end: '2010-08-22'
+  colour: '#7AB51D'
+  notes: null
+- ref: '89'
+  termini:
+  - Neustrie
+  - La Montagne / Bac Indret
+  operator: CTA / La Montagne
+  start: '1994-08-29'
+  end: '2010-07-09'
+  colour: '#E8BA74'
+  notes: null
+- ref: '90'
+  termini:
+  - Orvault-Morlière
+  - Sautron
+  operator: SEMITAN / Saint Herblain
+  start: '1979-04-17'
+  end: '2015-08-23'
+  colour: '#D49E2D'
+  notes: null
+- ref: '92'
+  termini:
+  - Toutes Aides
+  - Thouaré sur Loire
+  operator: SEMITAN / Le Bêle
+  start: '1979-09-03'
+  end: '2013-08-25'
+  colour: '#C9D200'
+  notes: null
+- ref: '94'
+  termini:
+  - Greneraie
+  - Les Sorinières
+  operator: FAST QUÉRARD / Les Sorinières
+  start: '1979-09-03'
+  end: '2012-09-30'
+  colour: '#7AB51D'
+  notes: null
+- ref: '99'
+  termini:
+  - Neustrie
+  - Bac du Pellerin
+  operator: CTA / La Montagne
+  start: '1981-09-07'
+  end: '2015-08-23'
+  colour: '#FBA61C'
+  notes: null
+- ref: A
+  termini:
+  - Souillarderie
+  - Thouaré sur Loire
+  operator: SEMITAN / Le Bêle
+  start: '1978-09-04'
+  end: '2013-08-25'
+  colour: '#C9D200'
+  notes: null
+- ref: B
+  termini:
+  - Commerce
+  - Hangar à Bananes
+  operator: SEMITAN / Trentemoult
+  start: '2007-06-01'
+  end: '2013-08-25'
+  colour: '#8DD8F8'
+  notes: null
+- ref: C
+  termini:
+  - Commerce
+  - Atlanpôle
+  operator: SEMITAN / Le Bêle
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#8DD8F8'
+  notes: Dernier départ prolongé à Carquefou Centre le samedi.
+- ref: D
+  termini:
+  - Commerce
+  - Gesvrine
+  operator: SEMITAN / Saint Herblain
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#CE8B3D'
+  notes: Dernier départ prolongé à La Chapelle-sur-Erdre le samedi.
+- ref: E
+  termini:
+  - Commerce
+  - Bout des Landes
+  operator: SEMITAN / Saint Herblain
+  start: '1978-09-04'
+  end: '1994-08-28'
+  colour: '#299D30'
+  notes: null
+- ref: F
+  termini:
+  - Commerce
+  - Nil-Thébaudières
+  operator: SEMITAN / Saint Herblain
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#FBA61C'
+  notes: Dernier départ prolongé à Sautron le samedi.
+- ref: G
+  termini:
+  - Commerce
+  - Mairie de Saint Herblain
+  operator: SEMITAN / Saint Herblain
+  start: '1978-09-04'
+  end: '1992-09-06'
+  colour: '#CA036A'
+  notes: null
+- ref: H
+  termini:
+  - Commerce
+  - Mairie de Saint Herblain
+  operator: SEMITAN / Saint Herblain
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#16C0F3'
+  notes: Dernier départ prolongé à Mairie de Couëron le samedi.
+- ref: K
+  termini:
+  - Pirmil
+  - Mairie de Rezé
+  operator: SEMITAN / Trentemoult
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#BFD630'
+  notes: Dernier départ prolongé de Seil au Pellerin le samedi.
+- ref: L
+  termini:
+  - Pirmil
+  - Gare de Vertou Nord
+  operator: SEMITAN / Trentemoult
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#9F76B4'
+  notes: Dernier départ prolongé à Thouaré-Centre le samedi.
+- ref: J
+  termini:
+  - Commerce > Mairie de Couëron
+  operator: SEMITAN
+  start: '1997-08-25'
+  end: '2007-08-25'
+  colour: '#A778AE'
+  notes: Service assuré par un taxi ou un bus en fonction de la demande. Circule uniquement le samedi.
+- ref: P
+  termini:
+  - Commerce > Le Pellerin
+  operator: SEMITAN
+  start: '1997-08-25'
+  end: '2006-11-04'
+  colour: '#A778AE'
+  notes: Service assuré par un taxi ou un bus en fonction de la demande. Circule uniquement le samedi.
+- ref: S
+  termini:
+  - Commerce > Mairie des Sorinières
+  operator: SEMITAN
+  start: '1997-08-25'
+  end: '2012-09-30'
+  colour: '#A778AE'
+  notes: Service assuré par un taxi ou un bus en fonction de la demande. Circule uniquement le samedi.

@@ -1,4 +1,4 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: 38-2006
 mode: bus
 category: Bus
@@ -13,9 +13,11 @@ names:
     à L'Aufrère) lors du lancement de la ligne 4.
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://web.archive.org/web/20070102235456/http://tanexpress.free.fr/dossiers/rentrees2006/06_11_2006.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+  start: '1977-09-05'
 successors:
 - '97'
 - '30'

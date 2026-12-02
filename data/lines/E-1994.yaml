@@ -1,0 +1,14 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: E-1994
+mode: bus
+category: Autre
+names:
+- ref: E
+  start: '1978-09-04'
+  end: '1994-08-28'
+  colour: '#299D30'
+  termini:
+  - Commerce
+  - Bout des Landes
+  sources:
+  - omnibus-anciennes

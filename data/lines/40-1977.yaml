@@ -1,0 +1,14 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: 40-1977
+mode: bus
+category: Bus
+names:
+- ref: '40'
+  start: 1968-03
+  end: '1977-03-06'
+  colour: '#FF655B'
+  termini:
+  - Sèvres / Chapeau Verni
+  - Sillon de Bretagne / Cholière / Petit Chantilly
+  sources:
+  - omnibus-anciennes

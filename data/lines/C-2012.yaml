@@ -1,0 +1,15 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: C-2012
+mode: bus
+category: Autre
+names:
+- ref: C
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#8DD8F8'
+  termini:
+  - Commerce
+  - Atlanpôle
+  notes: Dernier départ prolongé à Carquefou Centre le samedi.
+  sources:
+  - omnibus-anciennes

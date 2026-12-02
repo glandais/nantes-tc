@@ -1,4 +1,4 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: C9
 mode: bus
 category: Chronobus
@@ -10,9 +10,10 @@ names:
   termini:
   - Pirmil
   - La Herdrie
-  notes: Limitée à Pirmil en 2006. Remplacée par la ligne C9.
+  notes: Limitée à Pirmil en 2006. Remplacée par la ligne C9. Le dimanche, limitée à Basse Goulaine
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
 - ref: '39'
@@ -25,6 +26,7 @@ names:
   notes: Remplacée par la ligne C9.
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
 - ref: C9

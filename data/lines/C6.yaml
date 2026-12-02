@@ -1,4 +1,4 @@
-# Généré par scripts/import_wikipedia.py — peut être corrigé à la main.
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
 id: C6
 mode: bus
 category: Chronobus
@@ -12,8 +12,10 @@ names:
   notes: Prolongé de Dervallières à Hermeland en 2012. Remplacée par la ligne C6.
   sources:
   - wp-bus
+  - omnibus-anciennes
   - http://web.archive.org/web/20070105084026/http://tanexpress.free.fr/lignestan/ete2005/index.html
   - http://omnibus-nantes.fr/reseau_tan/lignes/h20142015/index.php
+  start: '1958-07-06'
 - ref: C6
   start: '2013-08-26'
   colour: '#9C75B4'

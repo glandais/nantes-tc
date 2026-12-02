@@ -1,0 +1,15 @@
+# Généré/enrichi par scripts/import_wikipedia.py et import_omnibus.py — peut être corrigé à la main.
+id: K-2012
+mode: bus
+category: Autre
+names:
+- ref: K
+  start: '1978-09-04'
+  end: '2012-09-30'
+  colour: '#BFD630'
+  termini:
+  - Pirmil
+  - Mairie de Rezé
+  notes: Dernier départ prolongé de Seil au Pellerin le samedi.
+  sources:
+  - omnibus-anciennes
