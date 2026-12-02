@@ -1,0 +1,23 @@
+<div class="mapview">
+  <aside class="panel">
+    <div class="yearbox">
+      <button id="play" title="Lecture">▶</button>
+      <input type="range" id="year" min="{{y0}}" max="{{y1}}" value="{{y1}}" step="1">
+      <output id="yearlabel">{{y1}}</output>
+    </div>
+    <div id="yearinfo" class="yearinfo"></div>
+    <div class="filters">
+      <label><input type="checkbox" data-f="tram" checked> Tramway</label>
+      <label><input type="checkbox" data-f="busway" checked> Busway</label>
+      <label><input type="checkbox" data-f="chrono" checked> Chronobus</label>
+      <label><input type="checkbox" data-f="bus" checked> Bus</label>
+      <label><input type="checkbox" data-f="other"> Nuit, navettes, navibus…</label>
+      <label><input type="checkbox" id="showstops"> Arrêts</label>
+    </div>
+    <h3>Événements de l'année</h3>
+    <ul id="events" class="events"></ul>
+    <h3>Lignes <span id="count"></span></h3>
+    <ul id="linelist" class="linelist"></ul>
+  </aside>
+  <div id="map" class="map"></div>
+</div>

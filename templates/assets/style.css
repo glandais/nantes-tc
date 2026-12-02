@@ -1,0 +1,63 @@
+:root { --fg:#1d2733; --muted:#5f6b78; --line:#e3e7ec; --bg:#f7f8fa; --accent:#00804a; }
+* { box-sizing: border-box; }
+body { margin:0; font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--fg); background:#fff; }
+a { color:#0b5cad; }
+nav.top { display:flex; gap:1.2rem; align-items:center; padding:.55rem 1rem; border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:1000; }
+nav.top a { text-decoration:none; color:var(--fg); font-weight:500; }
+nav.top .brand { font-weight:700; margin-right:auto; }
+nav.top .brand small { font-weight:400; color:var(--muted); }
+main { max-width:1300px; margin:0 auto; padding:1rem; }
+body:has(.mapview) main { max-width:none; padding:0; }
+footer { color:var(--muted); font-size:.8rem; padding:1rem; border-top:1px solid var(--line); text-align:center; }
+h1 { font-size:1.6rem; margin:.4rem 0 1rem; } h2 { font-size:1.15rem; margin:1.4rem 0 .5rem; } h3 { font-size:.95rem; margin:1rem 0 .4rem; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+.badge { display:inline-block; min-width:2.1em; padding:.05em .4em; border-radius:.35em; font-weight:700; text-align:center; font-size:.9em; margin-right:.25em; }
+.badge-link { text-decoration:none; }
+.hint { color:var(--muted); font-size:.85em; }
+.warn { background:#fff6db; border:1px solid #f0d78c; padding:.5rem .8rem; border-radius:6px; }
+
+/* carte */
+.mapview { display:grid; grid-template-columns:360px 1fr; height:calc(100vh - 46px); }
+.panel { overflow:auto; padding:.8rem 1rem; border-right:1px solid var(--line); background:var(--bg); }
+.map { height:100%; }
+.yearbox { display:flex; align-items:center; gap:.5rem; }
+.yearbox input { flex:1; accent-color:var(--accent); }
+.yearbox output { font-size:1.8rem; font-weight:800; width:3.2em; text-align:right; }
+.yearbox button { border:1px solid var(--line); background:#fff; border-radius:50%; width:2.2rem; height:2.2rem; cursor:pointer; }
+.yearinfo { color:var(--muted); font-size:.85rem; margin:.3rem 0 .6rem; }
+.filters { display:flex; flex-wrap:wrap; gap:.2rem .8rem; font-size:.88rem; }
+.events, .linelist { list-style:none; padding:0; margin:0; font-size:.88rem; }
+.events li { padding:.25rem 0; border-bottom:1px dashed var(--line); }
+.events time { color:var(--muted); font-size:.8rem; display:block; }
+.linelist li { display:flex; gap:.4rem; align-items:baseline; padding:.2rem .2rem; border-radius:4px; cursor:pointer; }
+.linelist li:hover, .linelist li.hl { background:#e8eef5; }
+.linelist .t { flex:1; }
+.linelist .nogeo { color:var(--muted); font-size:.75rem; }
+.leaflet-popup-content { font-size:.85rem; }
+
+/* lignes */
+ul.lines { list-style:none; padding:0; columns:2 420px; }
+ul.lines li { break-inside:avoid; }
+ul.lines a { display:flex; gap:.4rem; align-items:baseline; padding:.25rem; text-decoration:none; color:var(--fg); border-radius:4px; }
+ul.lines a:hover { background:var(--bg); }
+ul.lines .t { flex:1; } ul.lines .y { color:var(--muted); font-size:.85rem; white-space:nowrap; }
+.auto { font-size:.7rem; background:#eee; border-radius:3px; padding:0 .3em; color:var(--muted); }
+.line-head { display:flex; gap:1rem; align-items:center; }
+.line-head .refs .badge { font-size:1.5rem; }
+.line-head h1 { margin:0; } .sub { color:var(--muted); margin:.2rem 0; }
+.grid { display:grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap:1.5rem; }
+@media (max-width: 900px) { .grid, .mapview { grid-template-columns:1fr; } .mapview { height:auto; } .map { height:70vh; } }
+.linemap { height:460px; border-radius:8px; border:1px solid var(--line); }
+.year-pick { margin:.5rem 0; font-size:.9rem; color:var(--muted); }
+table { border-collapse:collapse; width:100%; font-size:.88rem; }
+th, td { text-align:left; vertical-align:top; padding:.35rem .4rem; border-bottom:1px solid var(--line); }
+.notes { color:var(--muted); font-size:.85em; margin-top:.2rem; }
+ul.src { margin:0; padding-left:1rem; font-size:.78rem; }
+ul.src a { word-break:break-word; }
+.hist p { margin:.3rem 0; }
+.stops { columns:2; font-size:.88rem; }
+.stops ol { margin:.2rem 0 .8rem; padding-left:1.6rem; }
+.stops h4 { margin:.3rem 0; font-size:.9rem; break-after:avoid; }
+.timeline { list-style:none; padding:0; } .timeline li { padding:.3rem 0; border-bottom:1px solid var(--line); }
+.timeline time { display:inline-block; width:10rem; color:var(--muted); }
+.basemap { filter: grayscale(1) contrast(.85) brightness(1.08); }
+.cur { color:var(--muted); font-style:italic; }

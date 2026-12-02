@@ -17,6 +17,8 @@ names:
   end: '1989-04-21'
   termini: [Mendès France – Bellevue, Haluchère]
   via: [Mendès France - Bellevue, Jamet, Commerce, Haluchère - Batignolles]
+  # L'ancien tracé Jamet ↔ Mendès France (avant 2000) n'existe plus : le tracé dessiné passe par le tracé actuel.
+  exclude_stops: [Romain Rolland, Lauriers, Jean Moulin]
   notes: Prolongement de Commerce à Mendès France – Bellevue via Jamet.
   sources: [wp-tram1]
 - ref: '1'
@@ -24,6 +26,8 @@ names:
   end: '2000-04-16'
   termini: [Mendès France – Bellevue, Beaujoire]
   via: [Mendès France - Bellevue, Jamet, Commerce, Haluchère - Batignolles, Beaujoire]
+  # L'ancien tracé Jamet ↔ Mendès France (avant 2000) n'existe plus : le tracé dessiné passe par le tracé actuel.
+  exclude_stops: [Romain Rolland, Lauriers, Jean Moulin]
   notes: Prolongement de Haluchère à Beaujoire (parc des expositions).
   sources: [wp-tram1]
 - ref: '1'

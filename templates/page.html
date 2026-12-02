@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} — Nantes TC</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="{{root}}assets/style.css">
+{{head}}
+</head>
+<body>
+<nav class="top">
+  <a class="brand" href="{{root}}index.html">Nantes&nbsp;TC <small>tram · busway · bus</small></a>
+  <a href="{{root}}index.html">Carte</a>
+  <a href="{{root}}lignes.html">Lignes</a>
+  <a href="{{root}}chronologie.html">Chronologie</a>
+  <a href="{{root}}sources.html">Sources</a>
+</nav>
+<main>
+{{body}}
+</main>
+<footer>Données : Wikipédia (CC BY-SA), © contributeurs OpenStreetMap (ODbL), GTFS Naolib / Nantes Métropole (ODbL).
+Projet non officiel, sans lien avec la Semitan ni Naolib. Généré le {{generated}}.</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>window.ROOT = "{{root}}";</script>
+<script src="{{root}}assets/common.js"></script>
+{{scripts}}
+</body>
+</html>
